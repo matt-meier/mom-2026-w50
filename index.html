@@ -1,0 +1,2492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gender Splits New Year's Resolutions Far More Than Geography Does | MakeoverMonday 2026 Week 50</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-canvas: #F7F6F2;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F3F1EB;
+      --bg-nav: #ECE9E0;
+      --ink: #1F2933;
+      --ink-strong: #162433;
+      --muted: #4A5568;
+      --border: #E2DFD5;
+      --border-strong: #CBD2D9;
+      /* Dimension 1: Gender (Teal vs Ochre) */
+      --female: #1B5E7A;
+      --female-soft: #E5F0F5;
+      --male: #A84808;
+      --male-soft: #FAECE2;
+      /* Dimension 2: Geography (Navy-Slate Sequential) */
+      --geo-1: #E6EEF6;
+      --geo-2: #C2D6EA;
+      --geo-3: #7CA2C9;
+      --geo-4: #366491;
+      --geo-5: #163859;
+      --geo-dc: #102740;
+      --geo-ring: #D49A2A;
+      /* Unified Resolution Category Palette (Locked Across All Chapters) */
+      --cat-pg: #234978;
+      --cat-humor: #A92A58;
+      --cat-humor-soft: #F6EBF0;
+      --cat-health: #4F7020;
+      --cat-other: #E2DFD5;
+      /* Dimension 3: Retweets (Plum vs Slate) */
+      --rt-plum: #6A3D7A;
+      --rt-plum-soft: #F6F1F8;
+      --rt-orig: #4E6B82;
+      --rt-orig-text: #3B566C;
+      --rt-zero: #D8D5CD;
+      /* Dimension 4: Temporal (Charcoal + Amber Partial) */
+      --time-line: #243447;
+      --time-bar: #B8C4CF;
+      --time-partial: #C98A2E;
+      --amber-text: #7C4807;
+      --amber-bg: #FBF5EA;
+      --amber-border: #E6D2AE;
+      /* Brand Footer */
+      --footer-bg: rgba(220, 230, 234, 0.92);
+      --footer-ink: #163859;
+      --radius-card: 10px;
+      --focus-ring: 2px solid #163859;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg-canvas);
+      color: var(--ink);
+      font-family: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+      font-variant-numeric: tabular-nums;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Accessibility Focus Rings */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    [tabindex="0"]:focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .app-shell {
+      max-width: 1201px;
+      margin: 0 auto;
+      padding: 16px 14px 28px;
+    }
+
+    /* Status / Loader Card */
+    .status-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--geo-5);
+      border-radius: var(--radius-card);
+      padding: 18px 20px;
+      margin: 16px 0;
+      box-shadow: 0 2px 10px rgba(22, 36, 51, 0.05);
+    }
+    .status-card.error {
+      border-left-color: var(--male);
+      background: #FFFBF7;
+    }
+    .status-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink-strong);
+      margin: 0 0 6px;
+    }
+    .status-body {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .file-picker-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 38px;
+      padding: 8px 16px;
+      background: var(--geo-5);
+      color: #FFFFFF;
+      border-radius: 20px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .file-picker-label:hover { background: #1E4973; }
+    .hidden { display: none !important; }
+
+    /* Hero Header */
+    .hero { margin-bottom: 16px; }
+    .hero-kicker {
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 6px;
+    }
+    .hero-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(22px, 4.6vw, 30px);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.35px;
+      color: var(--ink-strong);
+      margin: 0 0 8px;
+    }
+    .hero-sub {
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: var(--muted);
+      margin: 0;
+      max-width: 1060px;
+    }
+
+    /* BAN KPI Grid */
+    .ban-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 16px 0 14px;
+    }
+    .ban-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--geo-5);
+      border-radius: 8px;
+      padding: 12px 15px;
+    }
+    .ban-card.accent-gender { border-top-color: var(--male); }
+    .ban-card.accent-geo { border-top-color: var(--geo-5); }
+    .ban-card.accent-rt { border-top-color: var(--rt-plum); }
+    .ban-val {
+      font-family: 'Poppins', sans-serif;
+      font-size: 25px;
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--ink-strong);
+    }
+    .ban-card.accent-gender .ban-val { color: var(--male); }
+    .ban-card.accent-geo .ban-val { color: var(--geo-5); }
+    .ban-card.accent-rt .ban-val { color: var(--rt-plum); }
+    .ban-label {
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.35px;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-top: 3px;
+    }
+    .ban-scope {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Sticky Scroll-Story Navigation */
+    .story-nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(247, 246, 242, 0.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--border);
+      margin: 0 -14px 18px;
+      padding: 10px 14px;
+    }
+    .story-nav-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--bg-nav);
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      max-width: 100%;
+      padding-bottom: 2px;
+      scrollbar-width: thin;
+    }
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 6px 12px;
+      border-radius: 18px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--ink);
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .nav-pill:hover {
+      border-color: var(--geo-5);
+      color: var(--geo-5);
+    }
+    .nav-pill.active {
+      background: var(--geo-5);
+      border-color: var(--geo-5);
+      color: #FFFFFF;
+    }
+    .interaction-hint {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .hint-touch { display: none; }
+    @media (hover: none), (pointer: coarse) {
+      .hint-desktop { display: none; }
+      .hint-touch { display: inline; }
+    }
+
+    /* Chapter Cards */
+    .chapter {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 18px 16px 16px;
+      margin-bottom: 18px;
+      scroll-margin-top: 76px;
+    }
+    .chapter-head {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #EFECE4;
+    }
+    .chapter-kicker {
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+    .chapter-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(17px, 2.5vw, 20px);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--ink-strong);
+      margin: 0 0 5px;
+    }
+    .chapter-sub {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .inline-f { color: var(--female); font-weight: 700; }
+    .inline-m { color: var(--male); font-weight: 700; }
+
+    /* Control Toggles */
+    .control-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .control-label {
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    .toggle-btn {
+      min-height: 34px;
+      padding: 6px 12px;
+      border-radius: 18px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-canvas);
+      color: var(--ink);
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .toggle-btn:hover { border-color: var(--geo-5); }
+    .toggle-btn[aria-pressed="true"] {
+      background: var(--geo-5);
+      border-color: var(--geo-5);
+      color: #FFFFFF;
+    }
+    .reset-chip {
+      min-height: 34px;
+      padding: 6px 12px;
+      border-radius: 18px;
+      border: 1px solid var(--geo-4);
+      background: var(--geo-1);
+      color: var(--geo-5);
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Two-column Chapter Layouts */
+    .chapter-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+    .panel-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      color: var(--ink-strong);
+      margin: 0 0 4px;
+    }
+    .panel-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    .footnote {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 12px 0 0;
+      line-height: 1.45;
+    }
+    .legend-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+      font-size: 12.5px;
+      color: var(--ink);
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .swatch-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    /* CHAPTER 1: DUMBBELL & 0-100% STACKED TOPICS */
+    .dumbbell-axis { display: none; }
+    .dumbbell-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .db-row {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 8px 10px;
+      border-radius: 7px;
+      border: 1px solid transparent;
+      background: #FFFFFF;
+      cursor: pointer;
+      transition: background 0.14s ease, border-color 0.14s ease;
+    }
+    .db-row.top-tier { background: #F9F8F4; }
+    .db-row:hover, .db-row.is-active {
+      background: #F0F5F9;
+      border-color: #B9CDE0;
+    }
+    .db-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .db-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .db-row:not(.top-tier) .db-name { font-weight: 600; }
+    .db-stats-mobile {
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .db-track-wrap {
+      position: relative;
+      height: 22px;
+      background: linear-gradient(to right,
+        transparent 0%, transparent 22.6%, #ECEAE4 22.7%, #ECEAE4 22.85%, transparent 22.9%,
+        transparent 45.3%, #ECEAE4 45.4%, #ECEAE4 45.55%, transparent 45.6%,
+        transparent 68.0%, #ECEAE4 68.1%, #ECEAE4 68.25%, transparent 68.3%,
+        transparent 90.8%, #ECEAE4 90.9%, #ECEAE4 91.05%, transparent 91.1%);
+      border-left: 1px solid #CBD2D9;
+    }
+    .db-connector {
+      position: absolute;
+      top: 9px;
+      height: 4px;
+      border-radius: 2px;
+      opacity: 0.72;
+    }
+    .db-dot {
+      position: absolute;
+      top: 4px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid #FFFFFF;
+      transform: translateX(-50%);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+    }
+    .db-dot.female { background: var(--female); z-index: 2; }
+    .db-dot.male { background: var(--male); z-index: 2; }
+    .db-inline-val {
+      position: absolute;
+      top: 2px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+      line-height: 18px;
+      display: none;
+    }
+    .db-gap {
+      display: none;
+      font-size: 12px;
+      font-weight: 700;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* Chapter 1 Right: 0-100% Stacked Gender Topic Bars */
+    .topic-group-label {
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      margin: 10px 0 6px;
+    }
+    .topic-group-label.f-group { color: var(--female); margin-top: 0; }
+    .topic-group-label.m-group { color: var(--male); margin-top: 14px; }
+    .stacked-scale {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .topic-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .topic-row {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 6px 8px;
+      border-radius: 7px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.14s ease, border-color 0.14s ease;
+    }
+    .topic-row:hover, .topic-row.is-active {
+      background: #F0F5F9;
+      border-color: #B9CDE0;
+    }
+    .topic-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 13px;
+    }
+    .topic-name { font-weight: 700; color: var(--ink); }
+    .topic-n { font-size: 12px; color: var(--muted); white-space: nowrap; }
+    .stacked-track {
+      position: relative;
+      display: flex;
+      width: 100%;
+      height: 24px;
+      border-radius: 4px;
+      overflow: hidden;
+      background: #ECEAE4;
+    }
+    .stacked-seg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: #FFFFFF;
+      white-space: nowrap;
+      overflow: hidden;
+      transition: width 0.25s ease;
+    }
+    .stacked-seg.seg-f { background: var(--female); }
+    .stacked-seg.seg-m { background: var(--male); }
+    .parity-line {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      border-left: 2px dashed rgba(255, 255, 255, 0.92);
+      box-shadow: 0 0 0 1px rgba(22, 36, 51, 0.25);
+      pointer-events: none;
+    }
+
+    /* CHAPTER 2: GEOGRAPHY (TILE MAP + MOBILE LIST) */
+    .geo-mobile-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .mobile-state-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .mobile-state-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 8px 10px;
+      background: #FAF9F6;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .mobile-state-row:hover, .mobile-state-row.is-active {
+      background: #EDF4FA;
+      border-color: var(--geo-4);
+    }
+    .mobile-state-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 13.5px;
+    }
+    .mobile-state-name { font-weight: 700; color: var(--ink); }
+    .mobile-state-val { font-weight: 700; color: var(--geo-5); white-space: nowrap; }
+    .mobile-state-track {
+      height: 10px;
+      width: 100%;
+      background: #E6E3DA;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+    .mobile-state-fill { height: 100%; border-radius: 5px; }
+    .mobile-state-sub { font-size: 12px; color: var(--muted); }
+    .show-more-btn {
+      margin-top: 8px;
+      min-height: 36px;
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-canvas);
+      color: var(--geo-5);
+      font-family: 'Poppins', sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .tilemap-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 4px;
+    }
+    .tilemap-svg {
+      width: 100%;
+      min-width: 540px;
+      height: auto;
+      display: block;
+    }
+    .tile-group {
+      cursor: pointer;
+      transition: opacity 0.16s ease;
+    }
+    .tile-group:hover rect {
+      stroke: #162433;
+      stroke-width: 2.2;
+    }
+    .tile-group.dimmed { opacity: 0.28; }
+    .geo-legend-bins {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 10px;
+      font-size: 12px;
+    }
+    .geo-bin {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 24px;
+      padding: 2px 9px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid rgba(22, 36, 51, 0.12);
+    }
+    .geo-bin.dc-bin {
+      background: var(--geo-dc);
+      color: #FFFFFF;
+      border: 2px solid var(--geo-ring);
+    }
+
+    /* Regional Flip & Uniformity */
+    .region-block { margin-bottom: 18px; }
+    .region-flip-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .reg-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 8px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: #FAF9F6;
+      cursor: pointer;
+      transition: background 0.14s ease, border-color 0.14s ease;
+    }
+    .reg-row:hover, .reg-row.is-active {
+      background: #EDF4FA;
+      border-color: var(--geo-4);
+    }
+    .reg-row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .reg-name { font-weight: 700; font-size: 13.5px; color: var(--ink); }
+    .reg-bars {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .mini-metric-label { font-size: 12px; color: var(--muted); margin-bottom: 3px; }
+    .mini-track {
+      position: relative;
+      height: 14px;
+      background: #E8E5DC;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .mini-fill { height: 100%; border-radius: 4px; }
+    .us-avg-marker {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      border-left: 2px dashed #1F2933;
+      opacity: 0.65;
+    }
+
+    .uniform-list { display: flex; flex-direction: column; gap: 9px; }
+    .uniform-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      cursor: pointer;
+      padding: 4px 6px;
+      border-radius: 6px;
+    }
+    .uniform-row:hover, .uniform-row.is-active { background: #EDF4FA; }
+    .uniform-track {
+      display: flex;
+      width: 100%;
+      height: 24px;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .u-seg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      border-right: 1px solid #FFFFFF;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    .u-seg:last-child { border-right: none; }
+
+    /* CHAPTER 3: RETWEET AUDIT */
+    .comp-bar-block { margin-bottom: 16px; }
+    .comp-track {
+      display: flex;
+      width: 100%;
+      height: 34px;
+      border-radius: 5px;
+      overflow: hidden;
+      background: #ECEAE4;
+      margin: 6px 0 8px;
+    }
+    .comp-seg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      border-right: 1.5px solid #FFFFFF;
+      cursor: pointer;
+      white-space: nowrap;
+      overflow: hidden;
+      padding: 0 4px;
+      transition: filter 0.14s ease;
+    }
+    .comp-seg:last-child { border-right: none; }
+    .comp-seg:hover { filter: brightness(0.95); }
+
+    .parity-card {
+      background: #F9F8F4;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 13px 15px;
+    }
+    .parity-card-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--ink-strong);
+      margin: 0 0 6px;
+    }
+    .parity-line-item { font-size: 13px; margin: 5px 0; }
+
+    .rt-cat-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 14px;
+    }
+    .rt-cat-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 6px 8px;
+      border-radius: 7px;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .rt-cat-row:hover, .rt-cat-row.is-active {
+      background: #F6F1F8;
+      border-color: #D8C4E0;
+    }
+    .rt-cat-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 13px;
+    }
+    .rt-cat-name { font-weight: 700; color: var(--ink); }
+    .rt-cat-total { font-weight: 700; color: var(--ink-strong); white-space: nowrap; }
+    .rt-bar-track {
+      display: flex;
+      width: 100%;
+      height: 20px;
+      background: #F1EFE9;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .rt-seg-inh { background: var(--rt-plum); height: 100%; transition: width 0.25s ease; }
+    .rt-seg-orig { background: var(--rt-orig); height: 100%; transition: width 0.25s ease; }
+    .viral-badge {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 7px;
+      border-radius: 10px;
+      background: var(--rt-plum-soft);
+      border: 1px solid #D9C4E2;
+      color: var(--rt-plum);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .callout-box {
+      border-radius: 7px;
+      padding: 10px 13px;
+      margin-bottom: 10px;
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .callout-plum {
+      background: var(--rt-plum-soft);
+      border: 1px solid #D9C4E2;
+      color: var(--ink);
+    }
+    .callout-plum strong { color: var(--rt-plum); }
+    .callout-amber {
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-border);
+      color: var(--ink);
+      margin-bottom: 0;
+    }
+    .callout-amber strong { color: var(--amber-text); }
+
+    /* CHAPTER 4: TEMPORAL SVG CHARTS */
+    .chart-svg-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    .chart-svg {
+      width: 100%;
+      min-width: 310px;
+      height: auto;
+      display: block;
+    }
+    .svg-hit { cursor: pointer; }
+    .svg-hit:hover .vis-bar { filter: brightness(0.92); }
+
+    /* TOUCH-DISMISSIBLE TOOLTIP POP-UP */
+    .tooltip-card {
+      position: fixed;
+      z-index: 999;
+      width: min(310px, calc(100vw - 20px));
+      background: #FFFFFF;
+      color: var(--ink);
+      border: 1px solid #C5CFD9;
+      border-top: 3px solid var(--geo-5);
+      border-radius: 9px;
+      box-shadow: 0 12px 30px rgba(16, 39, 64, 0.22);
+      padding: 12px 14px 13px;
+      pointer-events: auto;
+      display: none;
+    }
+    .tooltip-card.visible { display: block; }
+    .tooltip-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .tooltip-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink-strong);
+      line-height: 1.25;
+      margin: 0;
+    }
+    .tooltip-close {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      min-width: 34px;
+      min-height: 34px;
+      margin: -6px -6px 0 0;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-canvas);
+      color: var(--ink);
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .tooltip-close:hover {
+      background: var(--geo-5);
+      border-color: var(--geo-5);
+      color: #FFFFFF;
+    }
+    .tooltip-body {
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+    .tooltip-body p { margin: 0 0 6px; }
+    .tooltip-body p:last-child { margin-bottom: 0; }
+    .tooltip-meta {
+      margin-top: 8px;
+      padding-top: 7px;
+      border-top: 1px solid #ECEAE4;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* MATT MEIER BRANDED FOOTER */
+    .branded-footer {
+      width: 100%;
+      min-height: 48px;
+      margin-top: 22px;
+      background: var(--footer-bg);
+      border-radius: 0 28px 0 28px;
+      padding: 10px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      color: var(--footer-ink);
+    }
+    .footer-icons {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .footer-icon-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      color: var(--footer-ink);
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .footer-icon-link:hover { background: rgba(22, 56, 89, 0.12); }
+    .footer-text {
+      font-family: 'Poppins', 'Lato', sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.55px;
+      text-transform: uppercase;
+      color: var(--footer-ink);
+      line-height: 1.4;
+    }
+
+    /* RESPONSIVE BREAKPOINTS */
+    @media (min-width: 480px) {
+      .ban-grid { grid-template-columns: repeat(2, 1fr); }
+      .db-row {
+        display: grid;
+        grid-template-columns: 162px 1fr 66px;
+        align-items: center;
+        gap: 10px;
+        padding: 6px 10px;
+      }
+      .db-head { display: block; text-align: right; }
+      .db-stats-mobile { display: none; }
+      .db-inline-val { display: block; }
+      .db-gap { display: block; }
+      .dumbbell-axis {
+        display: grid;
+        grid-template-columns: 162px 1fr 66px;
+        gap: 10px;
+        padding: 0 10px 4px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .dumbbell-ticks { position: relative; height: 18px; }
+      .dumbbell-ticks span { position: absolute; transform: translateX(-50%); }
+      .uniform-row {
+        display: grid;
+        grid-template-columns: 92px 1fr;
+        align-items: center;
+        gap: 10px;
+      }
+      .uniform-row .reg-name { text-align: right; }
+    }
+
+    @media (min-width: 680px) {
+      .geo-mobile-only { display: none !important; }
+      .geo-desktop-map { display: block !important; }
+    }
+
+    @media (max-width: 679px) {
+      .geo-desktop-map.mobile-hidden { display: none; }
+    }
+
+    @media (min-width: 960px) {
+      .app-shell { padding: 24px 28px 34px; }
+      .story-nav { margin: 0 -28px 18px; padding: 10px 28px; }
+      .ban-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; }
+      .chapter { padding: 20px 24px 18px; }
+      .chapter-head {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+      }
+      .control-bar { justify-content: flex-end; flex-shrink: 0; }
+      .grid-ch1 { grid-template-columns: 1.32fr 1fr; gap: 26px; }
+      .grid-ch2 { grid-template-columns: 1.24fr 1fr; gap: 26px; }
+      .grid-ch3 { grid-template-columns: 1fr 1.18fr; gap: 26px; }
+      .grid-ch4 { grid-template-columns: 1.12fr 1fr; gap: 26px; }
+      .branded-footer {
+        min-height: 45px;
+        border-radius: 0 50px 0 50px;
+        padding: 6px 26px;
+        flex-wrap: nowrap;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <p class="hero-kicker">MakeoverMonday 2026 Week 50 &nbsp;|&nbsp; U.S. New Year's Resolutions (Dec 2014 to Jan 2015)</p>
+      <h1 class="hero-title">Gender Splits New Year's Resolutions Far More Than Geography Does</h1>
+      <p class="hero-sub">Across 5,002 U.S. tweets, men and women post equally often, yet men pivot to humor while women prioritize personal growth and fitness. Regional tastes stay nearly identical even as population adjustment flips volume from the South to the Northeast.</p>
+    </header>
+
+    <section id="status-card" class="status-card" aria-live="polite">
+      <h2 id="status-title" class="status-title">Loading dataset...</h2>
+      <p id="status-body" class="status-body">Fetching verified resolution statistics from data.json.</p>
+      <div id="offline-picker" class="hidden">
+        <label class="file-picker-label" for="json-file-input">Select local data.json</label>
+        <input id="json-file-input" type="file" accept=".json,application/json" class="sr-only">
+      </div>
+    </section>
+
+    <main id="app-main" class="hidden">
+      <section class="ban-grid" aria-label="Headline key metrics">
+        <article class="ban-card">
+          <div class="ban-val" id="ban-total">5,002</div>
+          <div class="ban-label">Total Resolution Tweets</div>
+          <div class="ban-scope">50.2% male vs. 49.8% female (50 states + DC)</div>
+        </article>
+        <article class="ban-card accent-gender">
+          <div class="ban-val">1.73x</div>
+          <div class="ban-label">Men Post Humor More Often</div>
+          <div class="ban-scope">25.5% of male tweets vs. 14.8% female</div>
+        </article>
+        <article class="ban-card accent-geo">
+          <div class="ban-val">19.1 vs. 13.5</div>
+          <div class="ban-label">Northeast Leads Per Capita</div>
+          <div class="ban-scope">Tweets per 1M residents (South ranks last)</div>
+        </article>
+        <article class="ban-card accent-rt">
+          <div class="ban-val">83.9%</div>
+          <div class="ban-label">Retweets From Viral "RT" Copies</div>
+          <div class="ban-scope">11,809 of 14,070 RTs (37.3% rows null)</div>
+        </article>
+      </section>
+
+      <nav class="story-nav" aria-label="Story chapters">
+        <div class="story-nav-inner">
+          <div class="nav-links" id="nav-links">
+            <a href="#chapter-1" class="nav-pill active" data-chapter="chapter-1">1. Gender Split</a>
+            <a href="#chapter-2" class="nav-pill" data-chapter="chapter-2">2. Per-Capita Geography</a>
+            <a href="#chapter-3" class="nav-pill" data-chapter="chapter-3">3. Retweet Audit</a>
+            <a href="#chapter-4" class="nav-pill" data-chapter="chapter-4">4. Midnight Humor Shift</a>
+          </div>
+          <div class="interaction-hint">
+            <span class="hint-desktop">Hover or click any mark for details; use chapter toggles to compare views.</span>
+            <span class="hint-touch">Tap any mark for details; tap X or outside to close.</span>
+          </div>
+        </div>
+      </nav>
+
+      <!-- CHAPTER 1 -->
+      <section id="chapter-1" class="chapter" aria-labelledby="ch1-heading">
+        <div class="chapter-head">
+          <div>
+            <div class="chapter-kicker">Chapter 01 &nbsp;|&nbsp; Gender &amp; Resolution Intent</div>
+            <h2 id="ch1-heading" class="chapter-title">Personal Growth Tops Both Lists, but Men Put Humor Second While Women Choose Fitness</h2>
+            <p class="chapter-sub" id="ch1-sub">Share of tweets within <span class="inline-f">Women (n = 2,490)</span> vs. <span class="inline-m">Men (n = 2,512)</span> across all 10 categories. The gender gap holds strongly even when repeat tweeters are removed.</p>
+          </div>
+          <div class="control-bar" role="group" aria-label="Gender chart denominator">
+            <span class="control-label">Scope:</span>
+            <button type="button" class="toggle-btn" data-ch1-scope="all" aria-pressed="true">All Tweets (5,002)</button>
+            <button type="button" class="toggle-btn" data-ch1-scope="unique" aria-pressed="false">Unique Users (4,516)</button>
+          </div>
+        </div>
+
+        <div class="chapter-grid grid-ch1">
+          <div>
+            <h3 class="panel-title">Resolution Category Share by Gender</h3>
+            <p class="panel-desc">Sorted by total volume from Personal Growth (1,777) to Philanthropic (84).</p>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch-dot" style="background:var(--female);"></span>Women</span>
+              <span class="legend-item"><span class="swatch-dot" style="background:var(--male);"></span>Men</span>
+              <span class="legend-item" style="color:var(--muted);">Gap = Female % minus Male %</span>
+            </div>
+            <div class="dumbbell-axis" aria-hidden="true">
+              <span></span>
+              <div class="dumbbell-ticks">
+                <span style="left:0%;">0%</span>
+                <span style="left:22.73%;">10%</span>
+                <span style="left:45.45%;">20%</span>
+                <span style="left:68.18%;">30%</span>
+                <span style="left:90.91%;">40%</span>
+              </div>
+              <span style="text-align:right;">Gap</span>
+            </div>
+            <div id="ch1-dumbbell" class="dumbbell-list"></div>
+            <p class="footnote">Note: Three categories account for 72.5% of all tweets (3,625 of 5,002). Gender and category are strongly associated (chi-square test, p &lt; 0.0001).</p>
+          </div>
+
+          <div>
+            <h3 class="panel-title">Most Gender-Skewed Topics (0% to 100% Split)</h3>
+            <p class="panel-desc">Full 0% to 100% stacked gender split for high-volume topics (n &ge; 30). Dashed line marks 50% parity.</p>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch" style="background:var(--female);"></span>Female Share</span>
+              <span class="legend-item"><span class="swatch" style="background:var(--male);"></span>Male Share</span>
+              <span class="legend-item" style="color:var(--muted);">Dashed line = 50% parity</span>
+            </div>
+            <div class="stacked-scale" aria-hidden="true">
+              <span>0%</span><span>50% parity</span><span>100%</span>
+            </div>
+            <div id="ch1-topics"></div>
+            <p class="footnote">*Display spelling cleaned from raw CSV ("Excersize More"). Nine of the 15 most male-skewed topics are Humor subtopics; "Get a new job" is the top serious male-leaning topic.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 2 -->
+      <section id="chapter-2" class="chapter" aria-labelledby="ch2-heading">
+        <div class="chapter-head">
+          <div>
+            <div class="chapter-kicker">Chapter 02 &nbsp;|&nbsp; Geography &amp; 2014 U.S. Census Normalization</div>
+            <h2 id="ch2-heading" class="chapter-title">Population Adjustment Flips Volume to the Northeast, Yet Category Tastes Stay Uniform</h2>
+            <p class="chapter-sub">Raw state counts mirror population size closely. Adjusting by July 1, 2014 U.S. Census estimates moves the South from #1 to last, while all four regions keep the exact same top-3 resolution ranking.</p>
+          </div>
+          <div class="control-bar" role="group" aria-label="Map view mode">
+            <span class="control-label">Map View:</span>
+            <button type="button" class="toggle-btn" data-ch2-mode="per1m" aria-pressed="true">Tweets / 1M</button>
+            <button type="button" class="toggle-btn" data-ch2-mode="raw" aria-pressed="false">Raw Tweets</button>
+            <button type="button" class="toggle-btn" data-ch2-mode="topcat" aria-pressed="false">Top Category</button>
+            <button type="button" id="clear-region-btn" class="reset-chip hidden">Clear Region Filter</button>
+          </div>
+        </div>
+
+        <div class="chapter-grid grid-ch2">
+          <div>
+            <h3 class="panel-title" id="ch2-map-title">U.S. State Cartogram: Tweets per 1M Residents</h3>
+            <p class="panel-desc" id="ch2-map-desc">Equal-size state tiles keep DC (77.4/1M) and smaller Northeast states legible. Dots (&bull;) flag states with fewer than 30 tweets.</p>
+            <div id="ch2-legend" class="geo-legend-bins"></div>
+
+            <div class="geo-mobile-only geo-mobile-toolbar">
+              <div class="control-bar" role="group" aria-label="Mobile state layout">
+                <button type="button" class="toggle-btn" data-mobile-geo="list" aria-pressed="true">Ranked States</button>
+                <button type="button" class="toggle-btn" data-mobile-geo="map" aria-pressed="false">Tile Map (Scroll)</button>
+              </div>
+              <span style="font-size:12px; color:var(--muted);" id="mobile-state-count">Showing top 12 of 51</span>
+            </div>
+
+            <div id="ch2-mobile-list" class="geo-mobile-only"></div>
+
+            <div id="ch2-map-container" class="geo-desktop-map mobile-hidden">
+              <div class="tilemap-scroll">
+                <div id="ch2-tilemap"></div>
+              </div>
+            </div>
+
+            <p class="footnote">&bull; Dot marks low-sample jurisdictions (n &lt; 30 tweets; interpret per-capita rates and category shares cautiously). Population: U.S. Census Bureau July 1, 2014 estimates (318.86M total; U.S. average 15.7 tweets per 1M).</p>
+          </div>
+
+          <div>
+            <div class="region-block">
+              <h3 class="panel-title">The Regional Flip: Raw Volume vs. Per Capita</h3>
+              <p class="panel-desc">Click or tap a region to highlight its states on the map.</p>
+              <div id="ch2-region-flip" class="region-flip-list"></div>
+            </div>
+
+            <div>
+              <h3 class="panel-title">Regional Uniformity: Same Top 3 Everywhere</h3>
+              <p class="panel-desc">Category shares vary minimally across regions (no statistically significant regional gap).</p>
+              <div class="legend-row">
+                <span class="legend-item"><span class="swatch" style="background:var(--cat-pg);"></span>Personal Growth</span>
+                <span class="legend-item"><span class="swatch" style="background:var(--cat-humor);"></span>Humor</span>
+                <span class="legend-item"><span class="swatch" style="background:var(--cat-health);"></span>Health &amp; Fitness</span>
+                <span class="legend-item"><span class="swatch" style="background:var(--cat-other);"></span>Other 7</span>
+              </div>
+              <div id="ch2-region-uniform" class="uniform-list"></div>
+              <p class="footnote">Notable large-state splits (n &ge; 100): California skews male (55.1%) while New York skews female (53.6%). Virginia (25.4% Health) and Michigan (20.4% Health) favor fitness over humor, tracking with their ~60% female tweet share.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 3 -->
+      <section id="chapter-3" class="chapter" aria-labelledby="ch3-heading">
+        <div class="chapter-head">
+          <div>
+            <div class="chapter-kicker">Chapter 03 &nbsp;|&nbsp; Engagement &amp; Retweet Audit</div>
+            <h2 id="ch3-heading" class="chapter-title">Three in Four Tweets Earn Zero Retweets; Viral "RT" Copies Drive 83.9% of Total Retweet Volume</h2>
+            <p class="chapter-sub" id="ch3-sub">Evaluated across 3,136 tweets with populated retweet counts. Switch to Original Only to remove inherited viral counts and see how category rankings flip.</p>
+          </div>
+          <div class="control-bar" role="group" aria-label="Retweet scope">
+            <span class="control-label">Scope:</span>
+            <button type="button" class="toggle-btn" data-ch3-scope="all" aria-pressed="true">Populated (3,136)</button>
+            <button type="button" class="toggle-btn" data-ch3-scope="original" aria-pressed="false">Original Only (2,670)</button>
+          </div>
+        </div>
+
+        <div class="chapter-grid grid-ch3">
+          <div>
+            <div id="ch3-composition"></div>
+            <div id="ch3-parity" class="parity-card"></div>
+          </div>
+
+          <div>
+            <h3 class="panel-title" id="ch3-cat-title">Total Retweets by Category: Inherited "RT " vs. Original</h3>
+            <p class="panel-desc" id="ch3-cat-desc">Top 6 categories by recorded retweet sum. Tap any row to compare inherited vs. original engagement.</p>
+            <div class="legend-row" id="ch3-cat-legend">
+              <span class="legend-item"><span class="swatch" style="background:var(--rt-plum);"></span>Inherited via "RT " copy</span>
+              <span class="legend-item"><span class="swatch" style="background:var(--rt-orig);"></span>Original tweet</span>
+            </div>
+            <div id="ch3-cat-bars" class="rt-cat-list"></div>
+
+            <div id="ch3-viral-callout" class="callout-box callout-plum">
+              <strong>Why Finance tops the raw retweet sum:</strong> A single retweet copy (<code>RT @TweetLikeAGirI</code> about not spending money on food) carries 4,234 inherited retweets, representing 84.2% of Finance's 5,030 total. Switch to <strong>Original Only</strong> above and Personal Growth immediately overtakes Finance (1,320 vs. 551).
+            </div>
+
+            <div class="callout-box callout-amber">
+              <strong>Data Caveat (37.3% Missing Retweet Counts):</strong> Exactly 1,866 rows have null retweet counts, including 100% of Dec 21 to Dec 29 (1,443 rows), 80.9% of Dec 30 (310 of 383), and 7.4% of Dec 31 (113 of 1,529). Average retweets are intentionally omitted due to extreme viral skew.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 4 -->
+      <section id="chapter-4" class="chapter" aria-labelledby="ch4-heading">
+        <div class="chapter-head">
+          <div>
+            <div class="chapter-kicker">Chapter 04 &nbsp;|&nbsp; Temporal Mood Shift &amp; Capture Caveats</div>
+            <h2 id="ch4-heading" class="chapter-title">Humor Climbs From 17.6% Before New Year's Eve to 23.5% by January 2</h2>
+            <p class="chapter-sub">As midnight approaches and passes, the share of joking or sarcastic resolution tweets climbs 5.8 percentage points, while daily totals reflect uneven hourly capture windows.</p>
+          </div>
+          <div class="control-bar" role="group" aria-label="Temporal series">
+            <span class="control-label">Series:</span>
+            <button type="button" class="toggle-btn" data-ch4-mode="humor" aria-pressed="true">Humor Share %</button>
+            <button type="button" class="toggle-btn" data-ch4-mode="top3" aria-pressed="false">Top 3 Categories</button>
+          </div>
+        </div>
+
+        <div class="chapter-grid grid-ch4">
+          <div>
+            <h3 class="panel-title" id="ch4-trend-title">Humor Share of Tweets by Holiday Window (Zero Baseline)</h3>
+            <p class="panel-desc" id="ch4-trend-desc">Share of tweets classified as Humor across four holiday periods (overall average: 20.2%).</p>
+            <div id="ch4-trend-legend" class="legend-row hidden">
+              <span class="legend-item"><svg width="13" height="13" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#234978"/></svg>Personal Growth</span>
+              <span class="legend-item"><svg width="13" height="13" viewBox="0 0 14 14" aria-hidden="true"><polygon points="7,1 13,7 7,13 1,7" fill="#A92A58"/></svg>Humor</span>
+              <span class="legend-item"><svg width="13" height="13" viewBox="0 0 14 14" aria-hidden="true"><polygon points="7,2 13,12 1,12" fill="#4F7020"/></svg>Health &amp; Fitness</span>
+            </div>
+            <div class="chart-svg-wrap" id="ch4-trend-svg"></div>
+            <p class="footnote">Note: Proportions compare category mix within each window and remain valid despite uneven capture hours; Jan 2 reflects morning tweets only (07:00 to 09:54, n = 375).</p>
+          </div>
+
+          <div>
+            <h3 class="panel-title">Daily Captured Volume &amp; Scraping Gaps</h3>
+            <p class="panel-desc">Dec 31 (1,529) and Jan 1 (1,272) supply 56.0% of tweets despite missing capture hours.</p>
+            <div class="legend-row">
+              <span class="legend-item"><span class="swatch" style="background:var(--time-bar);"></span>Full capture day</span>
+              <span class="legend-item"><span class="swatch" style="background:var(--time-partial);"></span>Partial capture window (active hours labeled below)</span>
+            </div>
+            <div class="chart-svg-wrap" id="ch4-daily-svg"></div>
+            <div class="callout-box callout-amber" style="margin-top:10px;">
+              <strong>Capture Gap Caveat:</strong> Daily counts cannot measure true 24-hour Twitter velocity. Dec 30 omits 11:00 to 17:59 (17h captured), Dec 31 omits 18:00 to 21:59 (20h), Jan 1 stops after 12:59 (12h), and Jan 2 includes only 07:00 to 09:54 (3h).
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MATT MEIER BRANDED FOOTER -->
+      <footer class="branded-footer" role="contentinfo">
+        <div class="footer-icons">
+          <a class="footer-icon-link" href="https://www.linkedin.com/in/meier2k8/" target="_blank" rel="noopener noreferrer" aria-label="Matt Meier on LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+          </a>
+          <a class="footer-icon-link" href="https://public.tableau.com/app/profile/matt5450/vizzes" target="_blank" rel="noopener noreferrer" aria-label="Matt Meier on Tableau Public">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M11.65 1h.7v2.45h2.45v.7h-2.45V6.6h-.7V4.15H9.2v-.7h2.45V1zm0 16.4h.7v2.45h2.45v.7h-2.45V23h-.7v-2.45H9.2v-.7h2.45V17.4zM1 11.65h2.45V9.2h.7v2.45H6.6v.7H4.15v2.45h-.7v-2.45H1v-.7zm16.4 0h2.45V9.2h.7v2.45H23v.7h-2.45v2.45h-.7v-2.45H17.4v-.7zM11.45 7.4h1.1v3.85H16.4v1.1h-3.85v3.85h-1.1v-3.85H7.6v-1.1h3.85V7.4zM5.6 4.7h.8v1.9h1.9v.8H6.4v1.9h-.8V7.4H3.7v-.8h1.9V4.7zm12 0h.8v1.9h1.9v.8h-1.9v1.9h-.8V7.4h-1.9v-.8h1.9V4.7zm-12 12h.8v1.9h1.9v.8H6.4v1.9h-.8v-1.9H3.7v-.8h1.9v-1.9zm12 0h.8v1.9h1.9v.8h-1.9v1.9h-.8v-1.9h-1.9v-.8h1.9v-1.9z"/>
+            </svg>
+          </a>
+        </div>
+        <div class="footer-text">CREATED BY MATT MEIER &nbsp;|&nbsp; #MAKEOVERMONDAY 2026 WEEK 50 &nbsp;|&nbsp; SOURCE: CROWDFLOWER (TWITTER 2015) &amp; U.S. CENSUS BUREAU (2014)</div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- TOUCH-DISMISSIBLE NARRATIVE TOOLTIP -->
+  <div id="app-tooltip" class="tooltip-card" role="dialog" aria-modal="false" aria-live="polite" aria-label="Chart detail">
+    <div class="tooltip-head">
+      <h3 id="tt-title" class="tooltip-title"></h3>
+      <button type="button" id="tt-close" class="tooltip-close" aria-label="Close details">&times;</button>
+    </div>
+    <div id="tt-body" class="tooltip-body"></div>
+    <div id="tt-meta" class="tooltip-meta"></div>
+  </div>
+
+  <script>
+  (function () {
+    'use strict';
+
+    var CACHE_KEY = 'mom2026_w50_resolutions_v1';
+    var DATA = null;
+
+    var state = {
+      ch1Scope: 'all',
+      ch2Mode: 'per1m',
+      ch2Region: null,
+      mobileGeoView: 'list',
+      mobileShowAll: false,
+      ch3Scope: 'all',
+      ch4Mode: 'humor'
+    };
+
+    var ttEl = document.getElementById('app-tooltip');
+    var ttTitle = document.getElementById('tt-title');
+    var ttBody = document.getElementById('tt-body');
+    var ttMeta = document.getElementById('tt-meta');
+    var ttClose = document.getElementById('tt-close');
+    var ttLocked = false;
+    var ttOpenedByTouch = false;
+    var activeMarkEl = null;
+
+    var statusCard = document.getElementById('status-card');
+    var statusTitle = document.getElementById('status-title');
+    var statusBody = document.getElementById('status-body');
+    var offlinePicker = document.getElementById('offline-picker');
+    var fileInput = document.getElementById('json-file-input');
+    var appMain = document.getElementById('app-main');
+
+    function fmtNum(n) {
+      return Number(n).toLocaleString('en-US');
+    }
+
+    function esc(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function showStatus(title, msg, isError, showPicker) {
+      statusCard.classList.remove('hidden');
+      statusCard.classList.toggle('error', Boolean(isError));
+      statusTitle.textContent = title;
+      statusBody.textContent = msg;
+      offlinePicker.classList.toggle('hidden', !showPicker);
+    }
+
+    window.addEventListener('error', function (evt) {
+      if (!DATA) {
+        showStatus('Runtime Error', 'The app encountered an unexpected error: ' + (evt.message || 'Unknown error'), true, true);
+      }
+    });
+    window.addEventListener('unhandledrejection', function (evt) {
+      if (!DATA) {
+        var reason = evt.reason && evt.reason.message ? evt.reason.message : String(evt.reason || 'Unknown promise rejection');
+        showStatus('Data Load Error', reason, true, true);
+      }
+    });
+
+    /* TOUCH-DISMISSIBLE TOOLTIP ENGINE (4-EDGE CLAMPED) */
+    function isFinePointer() {
+      return window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    }
+
+    function hideTooltip() {
+      ttEl.classList.remove('visible');
+      ttLocked = false;
+      ttOpenedByTouch = false;
+      if (activeMarkEl) {
+        activeMarkEl.classList.remove('is-active');
+        activeMarkEl = null;
+      }
+    }
+
+    function positionTooltip(clientX, clientY, anchorEl) {
+      var pad = 10;
+      var vw = window.innerWidth;
+      var vh = window.innerHeight;
+      var rect = ttEl.getBoundingClientRect();
+      var w = rect.width || Math.min(310, vw - 20);
+      var h = rect.height || 140;
+
+      var x = clientX;
+      var y = clientY;
+      if ((x === undefined || y === undefined || (x === 0 && y === 0)) && anchorEl) {
+        var ar = anchorEl.getBoundingClientRect();
+        x = ar.left + ar.width / 2;
+        y = ar.top + ar.height / 2;
+      }
+
+      var left = x + 14;
+      if (left + w + pad > vw) {
+        left = x - w - 14;
+      }
+      left = Math.max(pad, Math.min(left, vw - w - pad));
+
+      var top = y - h - 14;
+      if (top < pad) {
+        top = y + 18;
+      }
+      if (top + h + pad > vh) {
+        top = Math.max(pad, vh - h - pad);
+      }
+
+      ttEl.style.left = Math.round(left) + 'px';
+      ttEl.style.top = Math.round(top) + 'px';
+    }
+
+    function showTooltip(opts, evt, anchorEl, lock) {
+      if (activeMarkEl && activeMarkEl !== anchorEl) {
+        activeMarkEl.classList.remove('is-active');
+      }
+      activeMarkEl = anchorEl || null;
+      if (activeMarkEl) activeMarkEl.classList.add('is-active');
+
+      ttEl.style.borderTopColor = opts.accent || '#163859';
+      ttTitle.textContent = opts.title || '';
+      ttBody.innerHTML = opts.bodyHtml || '';
+      ttMeta.textContent = opts.meta || '';
+      ttMeta.classList.toggle('hidden', !opts.meta);
+
+      ttEl.classList.add('visible');
+      ttLocked = Boolean(lock);
+      ttOpenedByTouch = evt && (evt.pointerType === 'touch' || !isFinePointer());
+
+      var cx = evt && typeof evt.clientX === 'number' ? evt.clientX : undefined;
+      var cy = evt && typeof evt.clientY === 'number' ? evt.clientY : undefined;
+      positionTooltip(cx, cy, anchorEl);
+    }
+
+    function bindInteractive(el, getOpts) {
+      el.addEventListener('mouseenter', function (evt) {
+        if (!isFinePointer() || ttLocked) return;
+        showTooltip(getOpts(), evt, el, false);
+      });
+      el.addEventListener('mousemove', function (evt) {
+        if (!isFinePointer() || ttLocked || !ttEl.classList.contains('visible')) return;
+        positionTooltip(evt.clientX, evt.clientY, el);
+      });
+      el.addEventListener('mouseleave', function () {
+        if (!isFinePointer() || ttLocked) return;
+        hideTooltip();
+      });
+      el.addEventListener('click', function (evt) {
+        evt.stopPropagation();
+        if (ttLocked && activeMarkEl === el) {
+          hideTooltip();
+          return;
+        }
+        showTooltip(getOpts(), evt, el, true);
+      });
+      el.addEventListener('keydown', function (evt) {
+        if (evt.key === 'Enter' || evt.key === ' ') {
+          evt.preventDefault();
+          evt.stopPropagation();
+          showTooltip(getOpts(), null, el, true);
+        }
+      });
+    }
+
+    ttClose.addEventListener('click', function (evt) {
+      evt.stopPropagation();
+      hideTooltip();
+    });
+    ttEl.addEventListener('pointerdown', function (evt) { evt.stopPropagation(); });
+    ttEl.addEventListener('click', function (evt) { evt.stopPropagation(); });
+
+    document.addEventListener('pointerdown', function (evt) {
+      if (!ttEl.classList.contains('visible')) return;
+      if (ttEl.contains(evt.target)) return;
+      if (evt.target.closest && evt.target.closest('[data-interactive="true"]')) return;
+      hideTooltip();
+    });
+    document.addEventListener('keydown', function (evt) {
+      if (evt.key === 'Escape') hideTooltip();
+    });
+    window.addEventListener('resize', function () { hideTooltip(); });
+    window.addEventListener('scroll', function () {
+      if (ttEl.classList.contains('visible') && (ttOpenedByTouch || !isFinePointer())) {
+        hideTooltip();
+      }
+    }, { passive: true });
+
+    /* CHAPTER 1: GENDER DUMBBELL & 0-100% STACKED TOPICS */
+    function renderChapter1() {
+      var ds = state.ch1Scope === 'all' ? DATA.gender.all : DATA.gender.unique;
+      var topics = state.ch1Scope === 'all' ? DATA.gender.topicsAll : DATA.gender.topicsUnique;
+
+      document.getElementById('ch1-sub').innerHTML =
+        'Share of ' + (state.ch1Scope === 'all' ? 'tweets' : 'first tweets per unique user') +
+        ' within <span class="inline-f">Women (n = ' + fmtNum(ds.fTotal) + ')</span> vs. ' +
+        '<span class="inline-m">Men (n = ' + fmtNum(ds.mTotal) + ')</span> across all 10 categories. ' +
+        'Personal Growth leads both genders, while second place flips between Humor and Health &amp; Fitness.';
+
+      var dbWrap = document.getElementById('ch1-dumbbell');
+      dbWrap.innerHTML = '';
+      var maxVal = 44;
+
+      ds.categories.forEach(function (row, idx) {
+        var el = document.createElement('div');
+        el.className = 'db-row' + (idx < 3 ? ' top-tier' : '');
+        el.setAttribute('tabindex', '0');
+        el.setAttribute('role', 'button');
+        el.setAttribute('data-interactive', 'true');
+        el.setAttribute('aria-label', row.label + ': ' + row.fPct.toFixed(1) + '% of women, ' + row.mPct.toFixed(1) + '% of men');
+
+        var fPos = (row.fPct / maxVal) * 100;
+        var mPos = (row.mPct / maxVal) * 100;
+        var leftPos = Math.min(fPos, mPos);
+        var widthPct = Math.max(0.6, Math.abs(fPos - mPos));
+        var leadColor = row.fPct >= row.mPct ? 'var(--female)' : 'var(--male)';
+        var gapSign = row.gap > 0 ? '+' : '';
+        var gapColor = Math.abs(row.gap) >= 1.0 ? (row.gap > 0 ? 'var(--female)' : 'var(--male)') : 'var(--muted)';
+        var gapWeight = Math.abs(row.gap) >= 1.0 ? '700' : '400';
+
+        var inlineHtml = '';
+        if (Math.abs(row.fPct - row.mPct) >= 1.2 && Math.min(row.fPct, row.mPct) >= 6.0) {
+          if (row.fPct > row.mPct) {
+            inlineHtml =
+              '<span class="db-inline-val" style="left:calc(' + fPos.toFixed(2) + '% + 11px); color:var(--female);">' + row.fPct.toFixed(1) + '%</span>' +
+              '<span class="db-inline-val" style="left:calc(' + mPos.toFixed(2) + '% - 11px); transform:translateX(-100%); color:var(--male);">' + row.mPct.toFixed(1) + '%</span>';
+          } else {
+            inlineHtml =
+              '<span class="db-inline-val" style="left:calc(' + mPos.toFixed(2) + '% + 11px); color:var(--male);">' + row.mPct.toFixed(1) + '%</span>' +
+              '<span class="db-inline-val" style="left:calc(' + fPos.toFixed(2) + '% - 11px); transform:translateX(-100%); color:var(--female);">' + row.fPct.toFixed(1) + '%</span>';
+          }
+        } else {
+          var maxPos = Math.max(fPos, mPos);
+          var extra = row.cat === 'Career' ? ' (' + row.mShare.toFixed(1) + '% male)' : '';
+          inlineHtml =
+            '<span class="db-inline-val" style="left:calc(' + maxPos.toFixed(2) + '% + 12px); color:var(--muted); font-weight:600;">' +
+            row.fPct.toFixed(1) + '% F / ' + row.mPct.toFixed(1) + '% M' + extra + '</span>';
+        }
+
+        el.innerHTML =
+          '<div class="db-head">' +
+            '<span class="db-name">' + esc(row.label) + '</span>' +
+            '<span class="db-stats-mobile"><strong style="color:var(--female);">' + row.fPct.toFixed(1) + '% F</strong> &middot; <strong style="color:var(--male);">' + row.mPct.toFixed(1) + '% M</strong></span>' +
+          '</div>' +
+          '<div class="db-track-wrap">' +
+            '<div class="db-connector" style="left:' + leftPos.toFixed(2) + '%; width:' + widthPct.toFixed(2) + '%; background:' + leadColor + ';"></div>' +
+            '<div class="db-dot female" style="left:' + fPos.toFixed(2) + '%;"></div>' +
+            '<div class="db-dot male" style="left:' + mPos.toFixed(2) + '%;"></div>' +
+            inlineHtml +
+          '</div>' +
+          '<div class="db-gap" style="color:' + gapColor + '; font-weight:' + gapWeight + ';">' + gapSign + row.gap.toFixed(1) + ' pp</div>';
+
+        bindInteractive(el, function () {
+          var leader = row.gap > 0 ? 'Women lead by ' + row.gap.toFixed(1) + ' percentage points.' :
+            (row.gap < 0 ? 'Men lead by ' + Math.abs(row.gap).toFixed(1) + ' percentage points.' : 'Nearly identical share across genders.');
+          return {
+            title: row.label,
+            accent: row.gap >= 0 ? '#1B5E7A' : '#A84808',
+            bodyHtml:
+              '<p><strong>Women:</strong> ' + fmtNum(row.f) + ' (' + row.fPct.toFixed(1) + '% of women; ' + row.fShare.toFixed(1) + '% of category)</p>' +
+              '<p><strong>Men:</strong> ' + fmtNum(row.m) + ' (' + row.mPct.toFixed(1) + '% of men; ' + row.mShare.toFixed(1) + '% of category)</p>' +
+              '<p>' + leader + '</p>',
+            meta: 'Total in category: ' + fmtNum(row.total) + ' (' + (row.total / ds.n * 100).toFixed(1) + '% of ' + fmtNum(ds.n) + ')'
+          };
+        });
+        dbWrap.appendChild(el);
+      });
+
+      var topWrap = document.getElementById('ch1-topics');
+      topWrap.innerHTML = '';
+
+      function addTopicSection(headingText, cls, list) {
+        var h = document.createElement('div');
+        h.className = 'topic-group-label ' + cls;
+        h.textContent = headingText;
+        topWrap.appendChild(h);
+
+        var ul = document.createElement('div');
+        ul.className = 'topic-list';
+
+        list.forEach(function (t) {
+          var rowEl = document.createElement('div');
+          rowEl.className = 'topic-row';
+          rowEl.setAttribute('tabindex', '0');
+          rowEl.setAttribute('role', 'button');
+          rowEl.setAttribute('data-interactive', 'true');
+          rowEl.setAttribute('aria-label', t.label + ': ' + t.fShare.toFixed(1) + '% female, ' + t.mShare.toFixed(1) + '% male, n=' + t.total);
+
+          rowEl.innerHTML =
+            '<div class="topic-meta">' +
+              '<span class="topic-name">' + esc(t.label) + '</span>' +
+              '<span class="topic-n">n = ' + fmtNum(t.total) + '</span>' +
+            '</div>' +
+            '<div class="stacked-track">' +
+              '<div class="stacked-seg seg-f" style="width:' + t.fShare.toFixed(1) + '%;">' + t.fShare.toFixed(1) + '% F</div>' +
+              '<div class="stacked-seg seg-m" style="width:' + t.mShare.toFixed(1) + '%;">' + t.mShare.toFixed(1) + '% M</div>' +
+              '<div class="parity-line" aria-hidden="true"></div>' +
+            '</div>';
+
+          bindInteractive(rowEl, function () {
+            return {
+              title: t.label,
+              accent: t.fShare >= t.mShare ? '#1B5E7A' : '#A84808',
+              bodyHtml:
+                '<p><strong>Female:</strong> ' + fmtNum(t.f) + ' (' + t.fShare.toFixed(1) + '%)</p>' +
+                '<p><strong>Male:</strong> ' + fmtNum(t.m) + ' (' + t.mShare.toFixed(1) + '%)</p>' +
+                '<p><strong>Parent Category:</strong> ' + esc(t.cat) + '</p>',
+              meta: 'Topic sample size: n = ' + fmtNum(t.total) + ' (' + (state.ch1Scope === 'all' ? 'All Tweets' : 'Unique Users') + ')'
+            };
+          });
+          ul.appendChild(rowEl);
+        });
+        topWrap.appendChild(ul);
+      }
+
+      addTopicSection('Most Female-Skewed Topics', 'f-group', topics.femaleSkew);
+      addTopicSection('Most Male-Skewed Topics', 'm-group', topics.maleSkew);
+    }
+
+    /* CHAPTER 2: GEOGRAPHY (TILE MAP + MOBILE LIST + REGIONS) */
+    function getStateStyle(s, mode) {
+      if (mode === 'per1m') {
+        if (s.code === 'DC') return { bg: '#102740', fg: '#FFFFFF', stroke: '#D49A2A', sw: 2.5 };
+        if (s.per1m < 10) return { bg: '#E6EEF6', fg: '#1F2933', stroke: '#CBD9E8', sw: 0.9 };
+        if (s.per1m < 14) return { bg: '#C2D6EA', fg: '#1F2933', stroke: '#AAC4DF', sw: 0.9 };
+        if (s.per1m < 18) return { bg: '#7CA2C9', fg: '#111820', stroke: '#668FB9', sw: 0.9 };
+        if (s.per1m < 25) return { bg: '#366491', fg: '#FFFFFF', stroke: '#285078', sw: 0.9 };
+        return { bg: '#163859', fg: '#FFFFFF', stroke: '#0D2640', sw: 0.9 };
+      }
+      if (mode === 'raw') {
+        if (s.tweets < 25) return { bg: '#E6EEF6', fg: '#1F2933', stroke: '#CBD9E8', sw: 0.9 };
+        if (s.tweets < 60) return { bg: '#C2D6EA', fg: '#1F2933', stroke: '#AAC4DF', sw: 0.9 };
+        if (s.tweets < 120) return { bg: '#7CA2C9', fg: '#111820', stroke: '#668FB9', sw: 0.9 };
+        if (s.tweets < 250) return { bg: '#366491', fg: '#FFFFFF', stroke: '#285078', sw: 0.9 };
+        return { bg: '#163859', fg: '#FFFFFF', stroke: '#0D2640', sw: 0.9 };
+      }
+      if (s.topCat === 'Health & Fitness') {
+        return { bg: '#4F7020', fg: '#FFFFFF', stroke: '#3A5316', sw: 1.0 };
+      }
+      return { bg: '#234978', fg: '#FFFFFF', stroke: '#193559', sw: 1.0 };
+    }
+
+    function stateTooltipOpts(s) {
+      var lowNote = s.lowSample ? ' (Small sample: interpret rates cautiously.)' : '';
+      return {
+        title: s.name + ' (' + s.code + ') | ' + s.region,
+        accent: state.ch2Mode === 'topcat' ? (s.topCat === 'Health & Fitness' ? '#4F7020' : '#234978') : '#163859',
+        bodyHtml:
+          '<p><strong>Tweets per 1M residents:</strong> ' + s.per1m.toFixed(1) + ' (U.S. avg: ' + DATA.geo.usPer1m.toFixed(1) + ')</p>' +
+          '<p><strong>Raw Volume:</strong> ' + fmtNum(s.tweets) + ' tweets (2014 Pop: ' + (s.pop / 1e6).toFixed(2) + 'M)</p>' +
+          '<p><strong>Top Category:</strong> ' + esc(s.topCat) + ' (' + s.topCatPct.toFixed(1) + '%)</p>' +
+          '<p><strong>Top 3 Mix:</strong> Growth ' + s.pgPct.toFixed(1) + '% &middot; Humor ' + s.humorPct.toFixed(1) + '% &middot; Health ' + s.healthPct.toFixed(1) + '%</p>',
+        meta: 'Gender split: ' + s.fPct.toFixed(1) + '% Female / ' + s.mPct.toFixed(1) + '% Male.' + lowNote
+      };
+    }
+
+    function renderChapter2() {
+      var mode = state.ch2Mode;
+      var activeReg = state.ch2Region;
+      var clearBtn = document.getElementById('clear-region-btn');
+      clearBtn.classList.toggle('hidden', !activeReg);
+      if (activeReg) clearBtn.textContent = 'Filter: ' + activeReg + ' (Clear)';
+
+      var mapTitle = document.getElementById('ch2-map-title');
+      var mapDesc = document.getElementById('ch2-map-desc');
+      var legendEl = document.getElementById('ch2-legend');
+
+      if (mode === 'per1m') {
+        mapTitle.textContent = 'U.S. State Cartogram: Tweets per 1M Residents';
+        mapDesc.textContent = 'Equal-size tiles keep DC (77.4/1M) and smaller Northeast states legible. Dots (\u2022) flag states with fewer than 30 tweets.';
+        legendEl.innerHTML =
+          '<span class="geo-bin" style="background:#E6EEF6;color:#1F2933;">&lt; 10</span>' +
+          '<span class="geo-bin" style="background:#C2D6EA;color:#1F2933;">10-14</span>' +
+          '<span class="geo-bin" style="background:#7CA2C9;color:#111820;">14-18</span>' +
+          '<span class="geo-bin" style="background:#366491;color:#FFFFFF;">18-25</span>' +
+          '<span class="geo-bin" style="background:#163859;color:#FFFFFF;">25+</span>' +
+          '<span class="geo-bin dc-bin">DC: 77.4</span>';
+      } else if (mode === 'raw') {
+        mapTitle.textContent = 'U.S. State Cartogram: Raw Tweet Counts';
+        mapDesc.textContent = 'Top 5 states (CA, NY, TX, FL, IL) generate 43.0% of all tweets, closely tracking population size.';
+        legendEl.innerHTML =
+          '<span class="geo-bin" style="background:#E6EEF6;color:#1F2933;">&lt; 25</span>' +
+          '<span class="geo-bin" style="background:#C2D6EA;color:#1F2933;">25-59</span>' +
+          '<span class="geo-bin" style="background:#7CA2C9;color:#111820;">60-119</span>' +
+          '<span class="geo-bin" style="background:#366491;color:#FFFFFF;">120-249</span>' +
+          '<span class="geo-bin" style="background:#163859;color:#FFFFFF;">250+</span>';
+      } else {
+        mapTitle.textContent = 'U.S. State Cartogram: #1 Resolution Category';
+        mapDesc.textContent = 'Personal Growth ranks #1 in 45 jurisdictions (including every state with 100+ tweets). Health & Fitness leads only 6 small-sample states (n \u2264 25).';
+        legendEl.innerHTML =
+          '<span class="geo-bin" style="background:#234978;color:#FFFFFF;">Personal Growth (45)</span>' +
+          '<span class="geo-bin" style="background:#4F7020;color:#FFFFFF;">Health &amp; Fitness (6, all n &le; 25)</span>';
+      }
+
+      var tile = 50;
+      var gap = 4;
+      var ox = 8;
+      var oy = 6;
+      var W = ox * 2 + 11 * tile + 10 * gap;
+      var H = oy * 2 + 8 * tile + 7 * gap;
+
+      var calloutTitle = mode === 'per1m'
+        ? 'DC (77.4/1M, n=51) is 4.9x the U.S. avg'
+        : (mode === 'raw' ? 'Top 5 states hold 43.0% of volume' : 'Personal Growth leads 45 of 51');
+      var calloutSub = mode === 'per1m'
+        ? 'Top states: NY (27.4), MA (23.1), AK (23.1\u2022), NV (22.2)'
+        : (mode === 'raw' ? 'CA (739), NY (541), TX (401), FL (258), IL (211)' : 'Health #1 only in WV, NE, AR, SD, DE, ND');
+
+      var svgParts = [
+        '<svg class="tilemap-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Interactive U.S. state cartogram">',
+        '<rect x="' + (ox + 2 * (tile + gap) - 2) + '" y="' + (oy + 2) + '" width="' + (6 * tile + 5 * gap + 4) + '" height="48" rx="6" fill="#F9F8F4" stroke="#E2DFD5" stroke-width="1"/>',
+        '<text x="' + (ox + 2 * (tile + gap) + 10) + '" y="' + (oy + 22) + '" font-size="12" font-weight="700" fill="#163859">' + esc(calloutTitle) + '</text>',
+        '<text x="' + (ox + 2 * (tile + gap) + 10) + '" y="' + (oy + 40) + '" font-size="12" fill="#4A5568">' + esc(calloutSub) + '</text>'
+      ];
+
+      DATA.geo.states.forEach(function (s) {
+        var x = ox + s.col * (tile + gap);
+        var y = oy + s.row * (tile + gap);
+        var st = getStateStyle(s, mode);
+        var valLabel = mode === 'per1m' ? s.per1m.toFixed(1) : (mode === 'raw' ? String(s.tweets) : (s.topCat === 'Health & Fitness' ? 'Health' : 'Growth'));
+        var dimCls = (activeReg && s.region !== activeReg) ? ' dimmed' : '';
+        var dotFill = st.fg === '#FFFFFF' ? '#FFFFFF' : '#1F2933';
+
+        svgParts.push(
+          '<g class="tile-group' + dimCls + '" data-state="' + s.code + '" data-interactive="true" tabindex="0" role="button" aria-label="' + esc(s.name) + ': ' + esc(valLabel) + '">' +
+            '<rect x="' + x + '" y="' + y + '" width="' + tile + '" height="' + tile + '" rx="6" fill="' + st.bg + '" stroke="' + st.stroke + '" stroke-width="' + st.sw + '"/>' +
+            '<text x="' + (x + tile / 2) + '" y="' + (y + 21) + '" text-anchor="middle" font-size="13" font-weight="700" fill="' + st.fg + '">' + s.code + '</text>' +
+            '<text x="' + (x + tile / 2) + '" y="' + (y + 38) + '" text-anchor="middle" font-size="12" fill="' + st.fg + '">' + esc(valLabel) + '</text>' +
+            (s.lowSample ? '<circle cx="' + (x + tile - 8) + '" cy="' + (y + 9) + '" r="2.6" fill="' + dotFill + '" fill-opacity="0.78"/>' : '') +
+          '</g>'
+        );
+      });
+      svgParts.push('</svg>');
+
+      var tileWrap = document.getElementById('ch2-tilemap');
+      tileWrap.innerHTML = svgParts.join('');
+
+      var stateByCode = {};
+      DATA.geo.states.forEach(function (s) { stateByCode[s.code] = s; });
+
+      tileWrap.querySelectorAll('.tile-group').forEach(function (g) {
+        var s = stateByCode[g.getAttribute('data-state')];
+        bindInteractive(g, function () { return stateTooltipOpts(s); });
+      });
+
+      var mapCont = document.getElementById('ch2-map-container');
+      var mobList = document.getElementById('ch2-mobile-list');
+      var mobCount = document.getElementById('mobile-state-count');
+
+      if (state.mobileGeoView === 'map') {
+        mapCont.classList.remove('mobile-hidden');
+        mobList.classList.add('hidden');
+        mobCount.textContent = 'Swipe map horizontally to explore';
+      } else {
+        mapCont.classList.add('mobile-hidden');
+        mobList.classList.remove('hidden');
+
+        var filtered = DATA.geo.states.filter(function (s) {
+          return !activeReg || s.region === activeReg;
+        });
+
+        filtered.sort(function (a, b) {
+          if (mode === 'per1m') return b.per1m - a.per1m;
+          if (mode === 'raw') return b.tweets - a.tweets;
+          if (a.topCat !== b.topCat) return a.topCat === 'Health & Fitness' ? -1 : 1;
+          return b.topCatPct - a.topCatPct;
+        });
+
+        var limit = state.mobileShowAll ? filtered.length : Math.min(12, filtered.length);
+        mobCount.textContent = 'Showing ' + limit + ' of ' + filtered.length + (activeReg ? ' in ' + activeReg : '');
+
+        var maxMetric = mode === 'per1m' ? 77.4 : (mode === 'raw' ? 739 : 100);
+        var listBox = document.createElement('div');
+        listBox.className = 'mobile-state-list';
+
+        filtered.slice(0, limit).forEach(function (s, idx) {
+          var st = getStateStyle(s, mode);
+          var barVal = mode === 'per1m' ? s.per1m : (mode === 'raw' ? s.tweets : s.topCatPct);
+          var barPct = Math.max(4, Math.min(100, (barVal / maxMetric) * 100));
+          var valTxt = mode === 'per1m' ? (s.per1m.toFixed(1) + ' / 1M') :
+            (mode === 'raw' ? (fmtNum(s.tweets) + ' tweets') : (s.topCat + ' (' + s.topCatPct.toFixed(0) + '%)'));
+
+          var item = document.createElement('div');
+          item.className = 'mobile-state-row';
+          item.setAttribute('tabindex', '0');
+          item.setAttribute('role', 'button');
+          item.setAttribute('data-interactive', 'true');
+          item.innerHTML =
+            '<div class="mobile-state-top">' +
+              '<span class="mobile-state-name">' + (idx + 1) + '. ' + esc(s.name) + ' (' + s.code + ')' + (s.lowSample ? ' &bull;' : '') + '</span>' +
+              '<span class="mobile-state-val">' + esc(valTxt) + '</span>' +
+            '</div>' +
+            '<div class="mobile-state-track"><div class="mobile-state-fill" style="width:' + barPct.toFixed(1) + '%; background:' + (st.bg === '#E6EEF6' ? '#7CA2C9' : st.bg) + ';"></div></div>' +
+            '<div class="mobile-state-sub">' + esc(s.region) + ' &middot; ' + fmtNum(s.tweets) + ' tweets &middot; Top: ' + esc(s.topCat) + '</div>';
+
+          bindInteractive(item, function () { return stateTooltipOpts(s); });
+          listBox.appendChild(item);
+        });
+
+        mobList.innerHTML = '';
+        mobList.appendChild(listBox);
+
+        if (filtered.length > 12) {
+          var moreBtn = document.createElement('button');
+          moreBtn.type = 'button';
+          moreBtn.className = 'show-more-btn';
+          moreBtn.textContent = state.mobileShowAll ? 'Show Top 12 Only' : ('Show All ' + filtered.length + ' States');
+          moreBtn.addEventListener('click', function () {
+            state.mobileShowAll = !state.mobileShowAll;
+            renderChapter2();
+          });
+          mobList.appendChild(moreBtn);
+        }
+      }
+
+      var flipWrap = document.getElementById('ch2-region-flip');
+      flipWrap.innerHTML = '';
+      var usMarkerPct = (DATA.geo.usPer1m / 22) * 100;
+
+      DATA.geo.regions.forEach(function (r) {
+        var row = document.createElement('div');
+        row.className = 'reg-row' + (activeReg === r.region ? ' is-active' : '');
+        row.setAttribute('tabindex', '0');
+        row.setAttribute('role', 'button');
+        row.setAttribute('data-interactive', 'true');
+        row.setAttribute('aria-label', r.region + ': ' + r.rawShare + '% raw volume (#' + r.rawRank + '), ' + r.per1m + ' tweets per 1M (#' + r.pcRank + ')');
+
+        var rawW = (r.rawShare / 36) * 100;
+        var pcW = (r.per1m / 22) * 100;
+        var pcColor = r.pcRank === 1 ? '#163859' : (r.pcRank === 2 ? '#366491' : '#7CA2C9');
+
+        row.innerHTML =
+          '<div class="reg-row-head">' +
+            '<span class="reg-name">' + esc(r.region) + '</span>' +
+            '<span style="font-size:12px; color:var(--muted);">' + fmtNum(r.tweets) + ' tweets &middot; ' + (r.pop / 1e6).toFixed(1) + 'M pop</span>' +
+          '</div>' +
+          '<div class="reg-bars">' +
+            '<div>' +
+              '<div class="mini-metric-label">Raw share: <strong>' + r.rawShare.toFixed(1) + '% (#' + r.rawRank + ')</strong></div>' +
+              '<div class="mini-track"><div class="mini-fill" style="width:' + rawW.toFixed(1) + '%; background:#B5C2CE;"></div></div>' +
+            '</div>' +
+            '<div>' +
+              '<div class="mini-metric-label">Per 1M: <strong style="color:var(--geo-5);">' + r.per1m.toFixed(1) + ' (#' + r.pcRank + ')</strong></div>' +
+              '<div class="mini-track">' +
+                '<div class="mini-fill" style="width:' + pcW.toFixed(1) + '%; background:' + pcColor + ';"></div>' +
+                '<div class="us-avg-marker" style="left:' + usMarkerPct.toFixed(1) + '%;" title="U.S. average 15.7 per 1M"></div>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+
+        row.addEventListener('click', function (evt) {
+          evt.stopPropagation();
+          state.ch2Region = (state.ch2Region === r.region) ? null : r.region;
+          renderChapter2();
+          showTooltip({
+            title: r.region + ' Region',
+            accent: '#163859',
+            bodyHtml:
+              '<p><strong>Per-Capita Rate:</strong> ' + r.per1m.toFixed(1) + ' tweets per 1M residents (Rank #' + r.pcRank + ' of 4)</p>' +
+              '<p><strong>Raw Volume:</strong> ' + fmtNum(r.tweets) + ' tweets (' + r.rawShare.toFixed(1) + '% of U.S.; Rank #' + r.rawRank + ')</p>' +
+              '<p><strong>Top 3 Mix:</strong> Personal Growth ' + r.pgPct.toFixed(1) + '% &middot; Humor ' + r.humorPct.toFixed(1) + '% &middot; Health ' + r.healthPct.toFixed(1) + '%</p>',
+            meta: state.ch2Region ? 'Map filtered to ' + r.region + ' states. Click again to show all 51.' : 'Showing all 4 U.S. regions.'
+          }, evt, row, true);
+        });
+        row.addEventListener('keydown', function (evt) {
+          if (evt.key === 'Enter' || evt.key === ' ') {
+            evt.preventDefault();
+            row.click();
+          }
+        });
+        flipWrap.appendChild(row);
+      });
+
+      var uniWrap = document.getElementById('ch2-region-uniform');
+      uniWrap.innerHTML = '';
+      DATA.geo.regions.forEach(function (r) {
+        var uRow = document.createElement('div');
+        uRow.className = 'uniform-row' + (activeReg === r.region ? ' is-active' : '');
+        uRow.setAttribute('tabindex', '0');
+        uRow.setAttribute('role', 'button');
+        uRow.setAttribute('data-interactive', 'true');
+        uRow.innerHTML =
+          '<span class="reg-name">' + esc(r.region) + '</span>' +
+          '<div class="uniform-track">' +
+            '<div class="u-seg" style="width:' + r.pgPct + '%; background:#234978; color:#FFFFFF;">' + r.pgPct.toFixed(0) + '%</div>' +
+            '<div class="u-seg" style="width:' + r.humorPct + '%; background:#A92A58; color:#FFFFFF;">' + r.humorPct.toFixed(0) + '%</div>' +
+            '<div class="u-seg" style="width:' + r.healthPct + '%; background:#4F7020; color:#FFFFFF;">' + r.healthPct.toFixed(0) + '%</div>' +
+            '<div class="u-seg" style="width:' + r.otherPct + '%; background:#E2DFD5; color:#1F2933;">' + r.otherPct.toFixed(0) + '%</div>' +
+          '</div>';
+
+        bindInteractive(uRow, function () {
+          return {
+            title: r.region + ' Category Mix',
+            accent: '#234978',
+            bodyHtml:
+              '<p><strong>#1 Personal Growth:</strong> ' + r.pgPct.toFixed(1) + '%</p>' +
+              '<p><strong>#2 Humor:</strong> ' + r.humorPct.toFixed(1) + '%</p>' +
+              '<p><strong>#3 Health &amp; Fitness:</strong> ' + r.healthPct.toFixed(1) + '%</p>' +
+              '<p><strong>Other 7 Categories:</strong> ' + r.otherPct.toFixed(1) + '%</p>',
+            meta: 'Gender split in ' + r.region + ': ' + r.fPct.toFixed(1) + '% Female (chi-square regional test p = 0.50).'
+          };
+        });
+        uniWrap.appendChild(uRow);
+      });
+    }
+
+    /* CHAPTER 3: RETWEET AUDIT */
+    function renderChapter3() {
+      var rt = DATA.retweets;
+      var origOnly = state.ch3Scope === 'original';
+      var compWrap = document.getElementById('ch3-composition');
+      var parityWrap = document.getElementById('ch3-parity');
+      var catWrap = document.getElementById('ch3-cat-bars');
+      var catTitle = document.getElementById('ch3-cat-title');
+      var catDesc = document.getElementById('ch3-cat-desc');
+      var catLegend = document.getElementById('ch3-cat-legend');
+      var viralBox = document.getElementById('ch3-viral-callout');
+
+      if (!origOnly) {
+        var pOrigZero = (rt.origZero / rt.populated * 100);
+        var pOrigPos = (rt.origPos / rt.populated * 100);
+        var pRtCopy = (rt.rtCopies / rt.populated * 100);
+
+        compWrap.innerHTML =
+          '<div class="comp-bar-block">' +
+            '<h3 class="panel-title">1. Share of Populated Tweets (n = ' + fmtNum(rt.populated) + ')</h3>' +
+            '<div class="comp-track">' +
+              '<div class="comp-seg" data-comp="origZero" data-interactive="true" tabindex="0" role="button" style="width:' + pOrigZero.toFixed(2) + '%; background:var(--rt-zero); color:#1F2933;">' + pOrigZero.toFixed(1) + '% Original, 0 RTs</div>' +
+              '<div class="comp-seg" data-comp="origPos" data-interactive="true" tabindex="0" role="button" style="width:' + pOrigPos.toFixed(2) + '%; background:var(--rt-orig); color:#FFFFFF;">' + pOrigPos.toFixed(1) + '%</div>' +
+              '<div class="comp-seg" data-comp="rtCopy" data-interactive="true" tabindex="0" role="button" style="width:' + pRtCopy.toFixed(2) + '%; background:var(--rt-plum); color:#FFFFFF;">' + pRtCopy.toFixed(1) + '%</div>' +
+            '</div>' +
+            '<div class="legend-row">' +
+              '<span class="legend-item"><span class="swatch" style="background:var(--rt-zero);"></span>Original, 0 RTs (' + fmtNum(rt.origZero) + ')</span>' +
+              '<span class="legend-item"><span class="swatch" style="background:var(--rt-orig);"></span>Original, 1+ RT (' + fmtNum(rt.origPos) + ')</span>' +
+              '<span class="legend-item"><span class="swatch" style="background:var(--rt-plum);"></span>"RT " Copies (' + fmtNum(rt.rtCopies) + ')</span>' +
+            '</div>' +
+          '</div>' +
+          '<div class="comp-bar-block">' +
+            '<h3 class="panel-title">2. Share of Total Retweet Sum (' + fmtNum(rt.totalRtSum) + ' RTs)</h3>' +
+            '<div class="comp-track">' +
+              '<div class="comp-seg" data-comp="volOrig" data-interactive="true" tabindex="0" role="button" style="width:' + rt.origSharePct + '%; background:var(--rt-orig); color:#FFFFFF;">' + rt.origSharePct.toFixed(1) + '%</div>' +
+              '<div class="comp-seg" data-comp="volRt" data-interactive="true" tabindex="0" role="button" style="width:' + rt.inheritedSharePct + '%; background:var(--rt-plum); color:#FFFFFF;">' + rt.inheritedSharePct.toFixed(1) + '% Inherited via "RT "</div>' +
+            '</div>' +
+            '<p class="footnote" style="margin-top:4px;">Overall 74.7% (' + fmtNum(rt.totalZero) + ' tweets, including ' + rt.rtZero + ' "RT " rows) have zero retweets. Original tweets generate just ' + fmtNum(rt.origRtSum) + ' of ' + fmtNum(rt.totalRtSum) + ' recorded retweets.</p>' +
+          '</div>';
+
+        var compInfo = {
+          origZero: { title: 'Original Tweets With 0 Retweets', accent: '#4E6B82', bodyHtml: '<p><strong>' + fmtNum(rt.origZero) + '</strong> original tweets (' + pOrigZero.toFixed(1) + '% of populated rows) received zero retweets.</p>', meta: 'Median retweets across all populated rows: 0.' },
+          origPos: { title: 'Original Tweets Earning 1+ Retweet', accent: '#4E6B82', bodyHtml: '<p><strong>' + fmtNum(rt.origPos) + '</strong> original tweets (' + pOrigPos.toFixed(1) + '%) earned at least one retweet, totaling ' + fmtNum(rt.origRtSum) + ' retweets.</p>', meta: 'Top original tweet: 1,035 RTs (Veronica Roth, Personal Growth).' },
+          rtCopy: { title: 'Inherited "RT " Copies', accent: '#6A3D7A', bodyHtml: '<p><strong>' + fmtNum(rt.rtCopies) + '</strong> rows begin with "RT " and inherit the original viral tweet\'s full retweet counter, totaling <strong>' + fmtNum(rt.inheritedRtSum) + '</strong> retweets.</p>', meta: 'Represents 14.9% of populated tweets but 83.9% of total retweet sum.' },
+          volOrig: { title: 'Original Tweet Retweet Volume', accent: '#4E6B82', bodyHtml: '<p>Original tweets account for <strong>' + fmtNum(rt.origRtSum) + '</strong> of ' + fmtNum(rt.totalRtSum) + ' total retweets (' + rt.origSharePct.toFixed(1) + '%).</p>', meta: 'Excludes all rows starting with "RT ".' },
+          volRt: { title: 'Inherited Retweet Volume', accent: '#6A3D7A', bodyHtml: '<p><strong>' + fmtNum(rt.inheritedRtSum) + '</strong> of ' + fmtNum(rt.totalRtSum) + ' total retweets (' + rt.inheritedSharePct.toFixed(1) + '%) come from "RT " copies carrying a source tweet\'s viral count.</p>', meta: 'Single highest RT row: 4,234 RTs in Finance.' }
+        };
+        compWrap.querySelectorAll('[data-comp]').forEach(function (el) {
+          var key = el.getAttribute('data-comp');
+          bindInteractive(el, function () { return compInfo[key]; });
+        });
+
+        parityWrap.innerHTML =
+          '<h3 class="parity-card-title">Original Tweets Only (n = 2,670): Gender Parity</h3>' +
+          '<p style="margin:0 0 8px; font-size:13px; color:var(--muted);">Raw retweet sums look female-heavy (11,991 vs. 2,079) only because viral "RT " copies skew female. On original tweets, men and women earn retweets at almost identical rates:</p>' +
+          '<p class="parity-line-item"><span class="inline-f">Women (n = ' + fmtNum(rt.genderOrig.fCount) + '):</span> <strong>' + rt.genderOrig.fPosPct.toFixed(1) + '% earn 1+ RT</strong> (median 0; max ' + fmtNum(rt.genderOrig.fMax) + ')</p>' +
+          '<p class="parity-line-item"><span class="inline-m">Men (n = ' + fmtNum(rt.genderOrig.mCount) + '):</span> <strong>' + rt.genderOrig.mPosPct.toFixed(1) + '% earn 1+ RT</strong> (median 0; max ' + fmtNum(rt.genderOrig.mMax) + ')</p>';
+
+        catTitle.textContent = 'Total Retweets by Category: Inherited "RT " vs. Original';
+        catDesc.textContent = 'Top 6 categories by recorded retweet sum. Tap any row to compare inherited vs. original counts.';
+        catLegend.innerHTML =
+          '<span class="legend-item"><span class="swatch" style="background:var(--rt-plum);"></span>Inherited via "RT " copy</span>' +
+          '<span class="legend-item"><span class="swatch" style="background:var(--rt-orig);"></span>Original tweet</span>';
+        viralBox.classList.remove('hidden');
+      } else {
+        var origTot = rt.origZero + rt.origPos;
+        var ozPct = (rt.origZero / origTot * 100);
+        var opPct = (rt.origPos / origTot * 100);
+
+        compWrap.innerHTML =
+          '<div class="comp-bar-block">' +
+            '<h3 class="panel-title">1. Original Tweets Breakdown (n = ' + fmtNum(origTot) + ')</h3>' +
+            '<div class="comp-track">' +
+              '<div class="comp-seg" style="width:' + ozPct.toFixed(2) + '%; background:var(--rt-zero); color:#1F2933;">' + ozPct.toFixed(1) + '% Zero RTs (' + fmtNum(rt.origZero) + ')</div>' +
+              '<div class="comp-seg" style="width:' + opPct.toFixed(2) + '%; background:var(--rt-orig); color:#FFFFFF;">' + opPct.toFixed(1) + '%</div>' +
+            '</div>' +
+            '<p class="footnote" style="margin-top:4px;">With 466 "RT " copies stripped out, 87.6% of original resolution tweets earn zero retweets, and total retweet volume drops 83.9% from 14,070 to 2,261.</p>' +
+          '</div>';
+
+        parityWrap.innerHTML =
+          '<h3 class="parity-card-title">Original Tweets Only (n = 2,670): Gender Parity</h3>' +
+          '<p style="margin:0 0 8px; font-size:13px; color:var(--muted);">Men and women have nearly identical odds of earning at least one retweet on an original resolution:</p>' +
+          '<p class="parity-line-item"><span class="inline-f">Women (n = ' + fmtNum(rt.genderOrig.fCount) + '):</span> <strong>' + rt.genderOrig.fPosPct.toFixed(1) + '% earn 1+ RT</strong> (' + fmtNum(rt.genderOrig.fSum) + ' total RTs; max ' + fmtNum(rt.genderOrig.fMax) + ')</p>' +
+          '<p class="parity-line-item"><span class="inline-m">Men (n = ' + fmtNum(rt.genderOrig.mCount) + '):</span> <strong>' + rt.genderOrig.mPosPct.toFixed(1) + '% earn 1+ RT</strong> (' + fmtNum(rt.genderOrig.mSum) + ' total RTs; max ' + fmtNum(rt.genderOrig.mMax) + ')</p>';
+
+        catTitle.textContent = 'Original-Only Retweets by Category (Excludes "RT " Copies)';
+        catDesc.textContent = 'Removing inherited viral copies flips the leaderboard: Personal Growth leads at 1,320 retweets.';
+        catLegend.innerHTML = '<span class="legend-item"><span class="swatch" style="background:var(--rt-orig);"></span>Original tweet retweets</span>';
+        viralBox.classList.add('hidden');
+      }
+
+      var cats = rt.categories.slice();
+      if (origOnly) {
+        cats.sort(function (a, b) { return b.origRts - a.origRts; });
+      } else {
+        cats.sort(function (a, b) { return b.totalRts - a.totalRts; });
+      }
+      var top6 = cats.slice(0, 6);
+      var maxBar = origOnly ? Math.max(1400, top6[0].origRts) : Math.max(5200, top6[0].totalRts);
+
+      catWrap.innerHTML = '';
+      top6.forEach(function (c) {
+        var row = document.createElement('div');
+        row.className = 'rt-cat-row';
+        row.setAttribute('tabindex', '0');
+        row.setAttribute('role', 'button');
+        row.setAttribute('data-interactive', 'true');
+
+        var valShow = origOnly ? c.origRts : c.totalRts;
+        var wInh = origOnly ? 0 : (c.inheritedRts / maxBar) * 100;
+        var wOrig = (c.origRts / maxBar) * 100;
+        var badge = (!origOnly && c.cat === 'Finance') ? '<span class="viral-badge">1 RT = 84.2%</span>' : '';
+
+        row.innerHTML =
+          '<div class="rt-cat-head">' +
+            '<span class="rt-cat-name">' + esc(c.label) + badge + '</span>' +
+            '<span class="rt-cat-total">' + fmtNum(valShow) + ' RTs</span>' +
+          '</div>' +
+          '<div class="rt-bar-track">' +
+            (wInh > 0 ? '<div class="rt-seg-inh" style="width:' + wInh.toFixed(2) + '%;"></div>' : '') +
+            (wOrig > 0 ? '<div class="rt-seg-orig" style="width:' + Math.max(0.8, wOrig).toFixed(2) + '%;"></div>' : '') +
+          '</div>';
+
+        bindInteractive(row, function () {
+          var inhPct = c.totalRts > 0 ? (c.inheritedRts / c.totalRts * 100).toFixed(1) : '0.0';
+          return {
+            title: c.label + ' Retweets',
+            accent: origOnly ? '#4E6B82' : '#6A3D7A',
+            bodyHtml:
+              '<p><strong>Total Recorded RTs:</strong> ' + fmtNum(c.totalRts) + ' (' + fmtNum(c.populatedTweets) + ' populated tweets)</p>' +
+              '<p><strong>Inherited via "RT ":</strong> ' + fmtNum(c.inheritedRts) + ' (' + inhPct + '%)</p>' +
+              '<p><strong>Original Tweets:</strong> ' + fmtNum(c.origRts) + ' RTs across ' + fmtNum(c.origTweets) + ' original tweets</p>',
+            meta: 'Share of original tweets earning 1+ RT: ' + c.origPosPct.toFixed(1) + '%'
+          };
+        });
+        catWrap.appendChild(row);
+      });
+    }
+
+    /* CHAPTER 4: TEMPORAL MOOD SHIFT & DAILY VOLUME */
+    function renderChapter4() {
+      var mode = state.ch4Mode;
+      var periods = DATA.temporal.periods;
+      var trendLegend = document.getElementById('ch4-trend-legend');
+      var trendTitle = document.getElementById('ch4-trend-title');
+      var trendDesc = document.getElementById('ch4-trend-desc');
+
+      var W = 560, H = 266;
+      var lm = 46, rm = 26, tm = 30, bm = 52;
+      var pw = W - lm - rm;
+      var ph = H - tm - bm;
+      var maxY = mode === 'humor' ? 28 : 44;
+      function yOf(v) { return tm + ph - (v / maxY) * ph; }
+      var xs = [0.12, 0.373, 0.627, 0.88].map(function (f) { return lm + pw * f; });
+
+      var svg = ['<svg class="chart-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Holiday window resolution category share chart">'];
+      var ticks = mode === 'humor' ? [0, 10, 20] : [0, 10, 20, 30, 40];
+      ticks.forEach(function (t) {
+        var ty = yOf(t);
+        svg.push('<line x1="' + lm + '" y1="' + ty.toFixed(1) + '" x2="' + (W - rm) + '" y2="' + ty.toFixed(1) + '" stroke="' + (t === 0 ? '#9AA5B1' : '#ECEAE4') + '" stroke-width="' + (t === 0 ? '1.3' : '1') + '"/>');
+        svg.push('<text x="' + (lm - 8) + '" y="' + (ty + 4).toFixed(1) + '" text-anchor="end" font-size="12" fill="#4A5568">' + t + '%</text>');
+      });
+
+      function markerSvg(shape, cx, cy, color) {
+        if (shape === 'diamond') {
+          var d = 6.5;
+          return '<polygon points="' + cx.toFixed(1) + ',' + (cy - d).toFixed(1) + ' ' +
+            (cx + d).toFixed(1) + ',' + cy.toFixed(1) + ' ' +
+            cx.toFixed(1) + ',' + (cy + d).toFixed(1) + ' ' +
+            (cx - d).toFixed(1) + ',' + cy.toFixed(1) + '" fill="' + color + '" stroke="#FFFFFF" stroke-width="1.6"/>';
+        }
+        if (shape === 'triangle') {
+          return '<polygon points="' + cx.toFixed(1) + ',' + (cy - 6.5).toFixed(1) + ' ' +
+            (cx + 6.5).toFixed(1) + ',' + (cy + 5.2).toFixed(1) + ' ' +
+            (cx - 6.5).toFixed(1) + ',' + (cy + 5.2).toFixed(1) + '" fill="' + color + '" stroke="#FFFFFF" stroke-width="1.6"/>';
+        }
+        return '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="5.5" fill="' + color + '" stroke="#FFFFFF" stroke-width="1.8"/>';
+      }
+
+      if (mode === 'humor') {
+        trendTitle.textContent = 'Humor Share of Tweets by Holiday Window (Zero Baseline)';
+        trendDesc.textContent = 'Share of tweets classified as Humor across four holiday windows (overall average: 20.2%).';
+        trendLegend.classList.add('hidden');
+
+        var yAvg = yOf(DATA.meta.overallHumorPct);
+        svg.push('<line x1="' + lm + '" y1="' + yAvg.toFixed(1) + '" x2="' + (W - rm) + '" y2="' + yAvg.toFixed(1) + '" stroke="#6E7B8B" stroke-width="1.2" stroke-dasharray="4,3"/>');
+        svg.push('<text x="' + (lm + 6) + '" y="' + (yAvg - 7).toFixed(1) + '" font-size="12" font-weight="700" fill="#4A5568">Overall avg: ' + DATA.meta.overallHumorPct.toFixed(1) + '%</text>');
+
+        var pathPts = [];
+        periods.forEach(function (p, i) {
+          var x = xs[i], y = yOf(p.humorPct), bh = yOf(0) - y;
+          pathPts.push((i === 0 ? 'M ' : 'L ') + x.toFixed(1) + ' ' + y.toFixed(1));
+          svg.push('<rect x="' + (x - 28).toFixed(1) + '" y="' + y.toFixed(1) + '" width="56" height="' + bh.toFixed(1) + '" rx="4" fill="#F6EBF0"/>');
+        });
+        svg.push('<path d="' + pathPts.join(' ') + '" fill="none" stroke="#A92A58" stroke-width="3.2"/>');
+
+        periods.forEach(function (p, i) {
+          var x = xs[i], y = yOf(p.humorPct);
+          svg.push(
+            '<g class="svg-hit" data-period="' + i + '" data-interactive="true" tabindex="0" role="button" aria-label="' + esc(p.key) + ': ' + p.humorPct.toFixed(1) + '% Humor">' +
+              '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="18" fill="transparent"/>' +
+              markerSvg('diamond', x, y, '#A92A58') +
+              '<text x="' + x.toFixed(1) + '" y="' + (y - 12).toFixed(1) + '" text-anchor="middle" font-size="13" font-weight="700" fill="#A92A58">' + p.humorPct.toFixed(1) + '%</text>' +
+              (i === 3 ? '<text x="' + x.toFixed(1) + '" y="' + (y - 27).toFixed(1) + '" text-anchor="middle" font-size="12" font-weight="700" fill="#7C4807">+5.8 pp vs. Pre-NYE</text>' : '') +
+              '<text x="' + x.toFixed(1) + '" y="' + (H - 28) + '" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1F2933">' + esc(p.key) + '</text>' +
+              '<text x="' + x.toFixed(1) + '" y="' + (H - 11) + '" text-anchor="middle" font-size="12" fill="#4A5568">' + esc(p.sub) + '</text>' +
+            '</g>'
+          );
+        });
+      } else {
+        trendTitle.textContent = 'Top 3 Categories Across Holiday Windows (Zero Baseline)';
+        trendDesc.textContent = 'Humor climbs steadily while Personal Growth dips slightly on Jan 2 and Health & Fitness stays near 15% to 18%.';
+        trendLegend.classList.remove('hidden');
+
+        var seriesDefs = [
+          { key: 'pgPct', color: '#234978', shape: 'circle', label: 'Personal Growth' },
+          { key: 'humorPct', color: '#A92A58', shape: 'diamond', label: 'Humor' },
+          { key: 'healthPct', color: '#4F7020', shape: 'triangle', label: 'Health & Fitness' }
+        ];
+        seriesDefs.forEach(function (sd) {
+          var pts = periods.map(function (p, i) {
+            return (i === 0 ? 'M ' : 'L ') + xs[i].toFixed(1) + ' ' + yOf(p[sd.key]).toFixed(1);
+          });
+          svg.push('<path d="' + pts.join(' ') + '" fill="none" stroke="' + sd.color + '" stroke-width="2.8"/>');
+          periods.forEach(function (p, i) {
+            var x = xs[i], y = yOf(p[sd.key]);
+            var yOff = -12;
+            if (sd.key === 'healthPct') {
+              yOff = (i === 0) ? -13 : 20;
+            } else if (sd.key === 'humorPct') {
+              yOff = (i === 0) ? 21 : -12;
+            }
+            svg.push(markerSvg(sd.shape, x, y, sd.color));
+            svg.push('<text x="' + x.toFixed(1) + '" y="' + (y + yOff).toFixed(1) + '" text-anchor="middle" font-size="12" font-weight="700" fill="' + sd.color + '">' + p[sd.key].toFixed(1) + '%</text>');
+          });
+        });
+
+        periods.forEach(function (p, i) {
+          var x = xs[i];
+          svg.push(
+            '<g class="svg-hit" data-period="' + i + '" data-interactive="true" tabindex="0" role="button" aria-label="' + esc(p.key) + ' top 3 category shares">' +
+              '<rect x="' + (x - 42).toFixed(1) + '" y="' + tm + '" width="84" height="' + (ph + 44) + '" fill="transparent"/>' +
+              '<text x="' + x.toFixed(1) + '" y="' + (H - 28) + '" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1F2933">' + esc(p.key) + '</text>' +
+              '<text x="' + x.toFixed(1) + '" y="' + (H - 11) + '" text-anchor="middle" font-size="12" fill="#4A5568">' + esc(p.sub) + '</text>' +
+            '</g>'
+          );
+        });
+      }
+
+      svg.push('</svg>');
+      var trendEl = document.getElementById('ch4-trend-svg');
+      trendEl.innerHTML = svg.join('');
+      trendEl.querySelectorAll('[data-period]').forEach(function (g) {
+        var p = periods[Number(g.getAttribute('data-period'))];
+        bindInteractive(g, function () {
+          return {
+            title: p.key + ' (' + p.sub + ')',
+            accent: '#A92A58',
+            bodyHtml:
+              '<p><strong>Humor Share:</strong> ' + p.humorPct.toFixed(1) + '%</p>' +
+              '<p><strong>Personal Growth:</strong> ' + p.pgPct.toFixed(1) + '% &middot; <strong>Health &amp; Fitness:</strong> ' + p.healthPct.toFixed(1) + '%</p>' +
+              '<p><strong>Captured Sample:</strong> ' + fmtNum(p.n) + ' tweets (' + p.fPct.toFixed(1) + '% female)</p>',
+            meta: 'Capture window: ' + p.captureNote
+          };
+        });
+      });
+
+      var daily = DATA.temporal.daily;
+      var DW = 510, DH = 232;
+      var dlm = 48, drm = 10, dtm = 24, dbm = 44;
+      var dpw = DW - dlm - drm, dph = DH - dtm - dbm;
+      var dMax = 1720;
+      function dyOf(v) { return dtm + dph - (v / dMax) * dph; }
+      var step = dpw / daily.length;
+      var bw = step * 0.68;
+
+      var dSvg = ['<svg class="chart-svg" viewBox="0 0 ' + DW + ' ' + DH + '" role="img" aria-label="Daily captured tweet volume and partial window hours">'];
+      [0, 500, 1000, 1500].forEach(function (t) {
+        var ty = dyOf(t);
+        dSvg.push('<line x1="' + dlm + '" y1="' + ty.toFixed(1) + '" x2="' + (DW - drm) + '" y2="' + ty.toFixed(1) + '" stroke="' + (t === 0 ? '#9AA5B1' : '#ECEAE4') + '" stroke-width="' + (t === 0 ? '1.3' : '1') + '"/>');
+        dSvg.push('<text x="' + (dlm - 7) + '" y="' + (ty + 4).toFixed(1) + '" text-anchor="end" font-size="12" fill="#4A5568">' + fmtNum(t) + '</text>');
+      });
+
+      daily.forEach(function (d, i) {
+        var cx = dlm + i * step + step / 2;
+        var y = dyOf(d.tweets);
+        var bh = Math.max(3, dyOf(0) - y);
+        var fill = d.partial ? '#C98A2E' : '#B8C4CF';
+        var showTopLbl = d.date === '2014-12-29' || d.date === '2014-12-31' || d.date === '2015-01-01' || d.date === '2015-01-02';
+
+        dSvg.push(
+          '<g class="svg-hit" data-day="' + i + '" data-interactive="true" tabindex="0" role="button" aria-label="' + d.date + ': ' + d.tweets + ' captured tweets">' +
+            '<rect x="' + (cx - step / 2).toFixed(1) + '" y="' + dtm + '" width="' + step.toFixed(1) + '" height="' + (dph + 34) + '" fill="transparent"/>' +
+            '<rect class="vis-bar" x="' + (cx - bw / 2).toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="3" fill="' + fill + '"/>' +
+            (showTopLbl ? '<text x="' + cx.toFixed(1) + '" y="' + (y - 6).toFixed(1) + '" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2933">' + fmtNum(d.tweets) + '</text>' : '') +
+            '<text x="' + cx.toFixed(1) + '" y="' + (dyOf(0) + 16).toFixed(1) + '" text-anchor="middle" font-size="12" fill="#4A5568">' + esc(d.short) + '</text>' +
+            (d.partial ? '<text x="' + cx.toFixed(1) + '" y="' + (dyOf(0) + 32).toFixed(1) + '" text-anchor="middle" font-size="12" font-weight="700" fill="#7C4807">' + esc(d.partialTag) + '</text>' : '') +
+          '</g>'
+        );
+      });
+      dSvg.push('</svg>');
+
+      var dailyEl = document.getElementById('ch4-daily-svg');
+      dailyEl.innerHTML = dSvg.join('');
+      dailyEl.querySelectorAll('[data-day]').forEach(function (g) {
+        var d = daily[Number(g.getAttribute('data-day'))];
+        bindInteractive(g, function () {
+          return {
+            title: d.date,
+            accent: d.partial ? '#C98A2E' : '#4E6B82',
+            bodyHtml:
+              '<p><strong>Captured Tweets:</strong> ' + fmtNum(d.tweets) + '</p>' +
+              '<p><strong>Humor Share:</strong> ' + d.humorPct.toFixed(1) + '%</p>' +
+              '<p><strong>Active Hours Captured:</strong> ' + d.activeHours + ' of 24 hours' + (d.partial ? ' (Partial window)' : '') + '</p>',
+            meta: 'Missing retweet_count on this date: ' + d.rtNullPct.toFixed(1) + '%'
+          };
+        });
+      });
+    }
+
+    /* CONTROLS & SCROLL-SPY NAVIGATION */
+    function bindControls() {
+      document.querySelectorAll('[data-ch1-scope]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.ch1Scope = btn.getAttribute('data-ch1-scope');
+          document.querySelectorAll('[data-ch1-scope]').forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b === btn));
+          });
+          hideTooltip();
+          renderChapter1();
+        });
+      });
+
+      document.querySelectorAll('[data-ch2-mode]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.ch2Mode = btn.getAttribute('data-ch2-mode');
+          document.querySelectorAll('[data-ch2-mode]').forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b === btn));
+          });
+          hideTooltip();
+          renderChapter2();
+        });
+      });
+
+      document.querySelectorAll('[data-mobile-geo]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.mobileGeoView = btn.getAttribute('data-mobile-geo');
+          document.querySelectorAll('[data-mobile-geo]').forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b === btn));
+          });
+          hideTooltip();
+          renderChapter2();
+        });
+      });
+
+      document.getElementById('clear-region-btn').addEventListener('click', function () {
+        state.ch2Region = null;
+        hideTooltip();
+        renderChapter2();
+      });
+
+      document.querySelectorAll('[data-ch3-scope]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.ch3Scope = btn.getAttribute('data-ch3-scope');
+          document.querySelectorAll('[data-ch3-scope]').forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b === btn));
+          });
+          hideTooltip();
+          renderChapter3();
+        });
+      });
+
+      document.querySelectorAll('[data-ch4-mode]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.ch4Mode = btn.getAttribute('data-ch4-mode');
+          document.querySelectorAll('[data-ch4-mode]').forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b === btn));
+          });
+          hideTooltip();
+          renderChapter4();
+        });
+      });
+
+      if ('IntersectionObserver' in window) {
+        var navPills = document.querySelectorAll('.nav-pill');
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var id = entry.target.id;
+              navPills.forEach(function (pill) {
+                pill.classList.toggle('active', pill.getAttribute('data-chapter') === id);
+              });
+            }
+          });
+        }, { rootMargin: '-25% 0px -60% 0px', threshold: 0.05 });
+
+        ['chapter-1', 'chapter-2', 'chapter-3', 'chapter-4'].forEach(function (id) {
+          var sec = document.getElementById(id);
+          if (sec) io.observe(sec);
+        });
+      }
+    }
+
+    function initApp(payload) {
+      if (!payload || !payload.meta || !payload.gender || !payload.geo || !payload.retweets || !payload.temporal) {
+        throw new Error('data.json is missing expected schema sections.');
+      }
+      DATA = payload;
+      statusCard.classList.add('hidden');
+      appMain.classList.remove('hidden');
+      bindControls();
+      renderChapter1();
+      renderChapter2();
+      renderChapter3();
+      renderChapter4();
+    }
+
+    /* RESILIENT LOCAL-FIRST DATA LOADER */
+    fileInput.addEventListener('change', function (evt) {
+      var file = evt.target.files && evt.target.files[0];
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function () {
+        try {
+          var parsed = JSON.parse(String(reader.result));
+          initApp(parsed);
+        } catch (err) {
+          showStatus('Invalid JSON File', 'Could not parse the selected file: ' + err.message, true, true);
+        }
+      };
+      reader.onerror = function () {
+        showStatus('File Read Error', 'Unable to read the selected local file.', true, true);
+      };
+      reader.readAsText(file);
+    });
+
+    function loadViaXHR(url) {
+      return new Promise(function (resolve, reject) {
+        var xhr = new XMLHttpRequest();
+        xhr.open('GET', url, true);
+        xhr.timeout = 10000;
+        xhr.onload = function () {
+          if (xhr.status >= 200 && xhr.status < 300) {
+            try { resolve(JSON.parse(xhr.responseText)); }
+            catch (e) { reject(e); }
+          } else {
+            reject(new Error('HTTP ' + xhr.status + ' loading ' + url));
+          }
+        };
+        xhr.onerror = function () { reject(new Error('Network error loading ' + url)); };
+        xhr.ontimeout = function () { reject(new Error('Timed out loading ' + url)); };
+        xhr.send();
+      });
+    }
+
+    function bootstrap() {
+      var isLocalHost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+
+      if (!isLocalHost) {
+        try {
+          var cached = window.sessionStorage && window.sessionStorage.getItem(CACHE_KEY);
+          if (cached) {
+            initApp(JSON.parse(cached));
+            return;
+          }
+        } catch (ignore) {}
+      }
+
+      if (window.location.protocol === 'file:') {
+        showStatus(
+          'Local File Preview Mode',
+          'Browsers block direct fetch() calls from file:// URLs. Select data.json below to preview offline, or run py serve.py.',
+          false,
+          true
+        );
+        return;
+      }
+
+      var dataUrl = './data.json';
+      var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 10000) : null;
+
+      fetch(dataUrl, {
+        cache: isLocalHost ? 'no-store' : 'default',
+        signal: ctrl ? ctrl.signal : undefined
+      })
+        .then(function (resp) {
+          if (!resp.ok) throw new Error('HTTP ' + resp.status + ' loading data.json');
+          return resp.json();
+        })
+        .catch(function () {
+          return loadViaXHR(dataUrl);
+        })
+        .then(function (json) {
+          if (timer) clearTimeout(timer);
+          if (!isLocalHost) {
+            try { window.sessionStorage.setItem(CACHE_KEY, JSON.stringify(json)); } catch (ignore) {}
+          }
+          initApp(json);
+        })
+        .catch(function (err) {
+          if (timer) clearTimeout(timer);
+          showStatus(
+            'Unable to Load data.json',
+            (err && err.message ? err.message : 'Network error.') + ' Ensure data.json sits beside index.html, or load it manually below.',
+            true,
+            true
+          );
+        });
+    }
+
+    bootstrap();
+  })();
+  </script>
+</body>
+</html>
